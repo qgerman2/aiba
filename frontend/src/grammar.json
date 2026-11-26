@@ -7442,7 +7442,7 @@
   "name": "Comparisons: “more … than”",
   "lesson": 14,
   "title": "比 · Comparisons (“more … than”)",
-  "source": "Chinese Grammar Wiki (AllSet Learning), “Basic comparisons with \"bi\"” — not from the textbook",
+  "source": "Lesson 14 (slides), slides 5–6, 44; Chinese Grammar Wiki (AllSet Learning), “Basic comparisons with \"bi\"”",
   "sourceUrl": "https://resources.allsetlearning.com/chinese/grammar/Basic_comparisons_with_%22bi%22",
   "sourceUrls": [
    "https://resources.allsetlearning.com/chinese/grammar/Basic_comparisons_with_%22bi%22",
@@ -7457,6 +7457,16 @@
    "不比 is not the normal negative of 比. A 不比 B + adj means “A is no more … than B” — they're about the same — and is used to contradict what someone has said. For “not as … as”, use 没有."
   ],
   "patterns": [
+   {
+    "label": "Lesson 14 slides",
+    "formula": "A + 比 + B + Adj",
+    "examples": [
+     "他比我高。",
+     "今天比昨天暖和。",
+     "唱歌比演话剧容易。",
+     "中文比西班牙语难。"
+    ]
+   },
    {
     "label": "Basic comparison",
     "formula": "A + 比 + B + Adj",
@@ -7697,7 +7707,7 @@
   "name": "Two ways to say “or”",
   "lesson": 14,
   "title": "或者 / 还是 · Two ways to say “or”",
-  "source": "Chinese Grammar Wiki (AllSet Learning), “Comparing \"haishi\" and \"huozhe\"” — not from the textbook",
+  "source": "Lesson 14 (slides), slides 17–18; Chinese Grammar Wiki (AllSet Learning), “Comparing \"haishi\" and \"huozhe\"”",
   "sourceUrl": "https://resources.allsetlearning.com/chinese/grammar/Comparing_%22haishi%22_and_%22huozhe%22",
   "explanation": [
    "English has one “or”; Chinese has two, and the choice depends on whether you're asking or stating.",
@@ -7706,6 +7716,16 @@
    "One catch: after phrases like 我不知道 or 我想知道, there is a hidden question inside the sentence, so you still use 还是: 我不知道他是老师还是学生."
   ],
   "patterns": [
+   {
+    "label": "Lesson 14 slides",
+    "formula": "或者 = or (statement) · 还是 = or (question of choice)",
+    "examples": [
+     "明天我坐公交车或者地铁去学校。",
+     "明天你坐公交车还是地铁去学校？",
+     "唱歌或者跳舞",
+     "明天我可能去超市，或者我在家休息。"
+    ]
+   },
    {
     "label": "还是 in questions",
     "formula": "Option A + 还是 + Option B ？",
@@ -7775,7 +7795,7 @@
   "name": "“Not as … as”",
   "lesson": 14,
   "title": "没有 (那么) · “not as … as”",
-  "source": "Chinese Grammar Wiki (AllSet Learning), “Basic comparisons with \"meiyou\"” — not from the textbook",
+  "source": "Lesson 14 (slides), slides 45, 48; Chinese Grammar Wiki (AllSet Learning), “Basic comparisons with \"meiyou\"”",
   "sourceUrl": "https://resources.allsetlearning.com/chinese/grammar/Basic_comparisons_with_%22meiyou%22",
   "sourceUrls": [
    "https://resources.allsetlearning.com/chinese/grammar/Basic_comparisons_with_%22meiyou%22",
@@ -7789,6 +7809,15 @@
    "Compared with 不比, 没有 is the clear, everyday choice: 你没有我高 says you are definitely shorter, while 你不比我高 only says you're not taller (you might be the same height)."
   ],
   "patterns": [
+   {
+    "label": "Lesson 14 slides",
+    "formula": "A + 没有 + B + Adj",
+    "examples": [
+     "中文没有西班牙语难。",
+     "坐火车没有坐高铁方便。",
+     "A：今天比昨天冷吗？B：我觉得今天没有昨天冷。"
+    ]
+   },
    {
     "label": "Not as … as",
     "formula": "A + 没有 + B + Adj",
@@ -7850,6 +7879,542 @@
    "没 alone is also common in speech: 今天没昨天冷。",
    "Your course material doesn't explain this point: it is inferred from the lesson 14 texts."
   ],
+  "missing": false
+ },
+ {
+  "point": "比 + 更 / 还 · Even more",
+  "name": "Comparisons: “even more …”",
+  "lesson": 14,
+  "title": "A + 比 + B + 更 / 还 + Adj",
+  "source": "Lesson 14 (slides), slide 44",
+  "explanation": [
+   "Add 更 gèng or 还 hái before the adjective to say that A is even more … than B."
+  ],
+  "patterns": [
+   {
+    "label": "Even more",
+    "formula": "A + 比 + B + 更 / 还 + Adj",
+    "examples": [
+     "今天比昨天还冷。",
+     "他比我更喜欢中文。"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "今天比昨天还冷。",
+    "pinyin": "Jīntiān bǐ zuótiān hái lěng.",
+    "es": "Today is even colder than yesterday."
+   },
+   {
+    "zh": "他比我更喜欢中文。",
+    "pinyin": "Tā bǐ wǒ gèng xǐhuan Zhōngwén.",
+    "es": "He likes Chinese even more than I do."
+   }
+  ],
+  "notes": [
+   "更 / 还 go before the adjective; don't combine them with 多了 after it (*更冷多了)."
+  ],
+  "missing": false
+ },
+ {
+  "point": "比 + Adj + 多了 / amount · How much more",
+  "name": "Comparisons: “much more” / by how much",
+  "lesson": 14,
+  "title": "A + 比 + B + Adj + 多了 / amount",
+  "source": "Lesson 14 (slides), slide 47",
+  "explanation": [
+   "To say A is much more …, add 多了 after the adjective.",
+   "To say by how much, put the amount after the adjective: 大三岁, 贵二十块钱."
+  ],
+  "patterns": [
+   {
+    "label": "Much more",
+    "formula": "A + 比 + B + Adj + 多了",
+    "examples": [
+     "唱歌比演话剧容易多了。",
+     "今天比昨天暖和多了。",
+     "你的汉语比我好多了。"
+    ]
+   },
+   {
+    "label": "By an amount",
+    "formula": "A + 比 + B + Adj + amount",
+    "examples": [
+     "我比弟弟大三岁。",
+     "这本书比那本书贵20块钱。"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "唱歌比演话剧容易多了。",
+    "pinyin": "Chànggē bǐ yǎn huàjù róngyì duō le.",
+    "es": "Singing is much easier than acting in a play."
+   },
+   {
+    "zh": "我比弟弟大三岁。",
+    "pinyin": "Wǒ bǐ dìdi dà sān suì.",
+    "es": "I'm three years older than my younger brother."
+   }
+  ],
+  "notes": [],
+  "missing": false
+ },
+ {
+  "point": "比 + V得 + Adj · Comparing actions",
+  "name": "Comparing how people do things",
+  "lesson": 14,
+  "title": "A + 比 + B + V + 得 + Adj",
+  "source": "Lesson 14 (slides), slide 48",
+  "explanation": [
+   "To compare how two people do something, combine 比 with a 得 complement. 比 + B goes before the verb or after 得."
+  ],
+  "patterns": [
+   {
+    "label": "Comparing actions",
+    "formula": "A + 比 + B + V得 + Adj  ·  A + V得 + 比 + B + Adj",
+    "examples": [
+     "他比我说得流利。",
+     "妹妹比我起得早。"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "他比我说得流利。",
+    "pinyin": "Tā bǐ wǒ shuō de liúlì.",
+    "es": "He speaks more fluently than me."
+   },
+   {
+    "zh": "妹妹比我起得早。",
+    "pinyin": "Mèimei bǐ wǒ qǐ de zǎo.",
+    "es": "My younger sister gets up earlier than me."
+   }
+  ],
+  "notes": [
+   "Slide 59: 我觉得你汉语说得比我好。"
+  ],
+  "missing": false
+ },
+ {
+  "point": "还没（有）……呢 · Not yet",
+  "name": "“Not yet”",
+  "lesson": 14,
+  "title": "S + 还没（有）+ V + 呢",
+  "source": "Lesson 14 (slides), slides 40–42",
+  "explanation": [
+   "Used to say that something has not happened yet, up to now. Translates as “not yet…”."
+  ],
+  "patterns": [
+   {
+    "label": "Not yet",
+    "formula": "S + 还没（有）+ V + 呢",
+    "examples": [
+     "我还没吃（饭）呢。",
+     "我还没做完呢。",
+     "他还没来呢。"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "A：你吃饭了吗？B：我还没吃（饭）呢。",
+    "pinyin": "",
+    "es": "A friend asks if you've eaten: I haven't eaten yet."
+   },
+   {
+    "zh": "A：你做完作业了吗？B：我还没做完呢。",
+    "pinyin": "",
+    "es": "Have you finished your homework? I haven't finished yet."
+   },
+   {
+    "zh": "A：小明来了吗？B：他还没来呢。",
+    "pinyin": "",
+    "es": "Waiting for a friend: he hasn't come yet."
+   },
+   {
+    "zh": "已经八点了，我弟弟还没起床呢。",
+    "pinyin": "Yǐjīng bā diǎn le, wǒ dìdi hái méi qǐchuáng ne.",
+    "es": "It's already eight, but my younger brother still hasn't got up."
+   }
+  ],
+  "notes": [],
+  "missing": false
+ },
+ {
+  "point": "多……啊！ · Exclamations",
+  "name": "Exclamations: “how …!”",
+  "lesson": 14,
+  "title": "多 + Adj / V + 啊！",
+  "source": "Lesson 14 (slides), slide 43",
+  "explanation": [
+   "Used in exclamations, with an exaggerated tone and strong emotion."
+  ],
+  "patterns": [
+   {
+    "label": "Exclamation",
+    "formula": "多 + Adj / V + 啊！",
+    "examples": [
+     "这个蛋糕多好吃啊！",
+     "这里多热闹啊！",
+     "他多喜欢你啊！"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "这个蛋糕很好吃。 → 这个蛋糕多好吃啊！",
+    "pinyin": "",
+    "es": "Normal statement → exclamation."
+   },
+   {
+    "zh": "这里很热闹。 → 这里多热闹啊！",
+    "pinyin": "",
+    "es": "It's lively here. → How lively it is here!"
+   }
+  ],
+  "notes": [
+   "From the dialogue: 写你们在中国的故事，多有意思啊！"
+  ],
+  "missing": false
+ },
+ {
+  "point": "Usage L14 · 开",
+  "name": "Opening, starting, holding events",
+  "lesson": 14,
+  "title": "开 kāi v.",
+  "source": "Lesson 14 (slides), slides 10–11",
+  "explanation": [
+   "(1) To open: 开门, 开窗. (2) To start: 开始, 开学.",
+   "(3) To organise or hold an event: 开晚会, 开会, 开庆祝会.",
+   "Other uses: 开车 (drive), 开花 (bloom), 开灯 (turn on a light), 开业 (open for business), 开玩笑 (joke), 开药 (prescribe), 开公司 (run a company)."
+  ],
+  "patterns": [
+   {
+    "label": "Hold an event",
+    "formula": "开 + 会 / 晚会",
+    "examples": [
+     "今年的留学生晚会六月才开。"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "开晚会",
+    "pinyin": "kāi wǎnhuì",
+    "es": "hold a party"
+   },
+   {
+    "zh": "开会",
+    "pinyin": "kāi huì",
+    "es": "have a meeting"
+   }
+  ],
+  "notes": [],
+  "missing": false
+ },
+ {
+  "point": "Usage L14 · 打",
+  "name": "Playing, calling and other actions",
+  "lesson": 14,
+  "title": "打 dǎ v.",
+  "source": "Lesson 14 (slides), slide 20",
+  "explanation": [
+   "Basic meaning: to hit. The exact meaning depends on the words that go with it."
+  ],
+  "patterns": [
+   {
+    "label": "Common uses",
+    "formula": "打 + …",
+    "examples": [
+     "打电话 (phone)",
+     "打折 (discount)",
+     "打扫 (clean)",
+     "打字 (type)",
+     "打针 (injection)",
+     "打架 (fight)",
+     "打招呼 (greet)",
+     "打篮球 (play basketball)",
+     "打扮 (dress up)",
+     "打印 (print)",
+     "打太极拳 (do tai chi)"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "我每天打太极拳。",
+    "pinyin": "Wǒ měi tiān dǎ tàijíquán.",
+    "es": "I do tai chi every day."
+   }
+  ],
+  "notes": [],
+  "missing": false
+ },
+ {
+  "point": "Usage L14 · 再说",
+  "name": "“Besides” / “later”",
+  "lesson": 14,
+  "title": "再说 zàishuō",
+  "source": "Lesson 14 (slides), slide 25",
+  "explanation": [
+   "(1) Besides, what's more: adds another reason.",
+   "(2) Let's talk about it later / we'll see."
+  ],
+  "patterns": [
+   {
+    "label": "Besides",
+    "formula": "…，再说，…",
+    "examples": [
+     "别去了，太冷了，再说，现在也晚了。",
+     "我不想开车去，再说，停车也不方便。"
+    ]
+   },
+   {
+    "label": "Later",
+    "formula": "下次再说",
+    "examples": [
+     "我现在很忙，我们下次再说吧。"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "这件衣服太贵了，别买了。再说，你也不喜欢这个颜色。",
+    "pinyin": "",
+    "es": "This is too expensive, don't buy it. Besides, you don't like the colour either."
+   }
+  ],
+  "notes": [],
+  "missing": false
+ },
+ {
+  "point": "Usage L14 · 商量",
+  "name": "Discussing to decide",
+  "lesson": 14,
+  "title": "商量 shāngliang v.",
+  "source": "Lesson 14 (slides), slide 15",
+  "explanation": [
+   "To talk something over in order to reach an agreement; to consult."
+  ],
+  "patterns": [
+   {
+    "label": "Talk it over",
+    "formula": "商量商量 / 商量一下 · 跟 + person + 商量",
+    "examples": [
+     "我们商量商量明天的计划吧。",
+     "他们商量了很久，决定去中国旅行。",
+     "我跟大家商量一下考试的时间。"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "咱们找他来商量商量吧。",
+    "pinyin": "Zánmen zhǎo tā lái shāngliang shāngliang ba.",
+    "es": "Let's get him over to talk it over."
+   }
+  ],
+  "notes": [],
+  "missing": false
+ },
+ {
+  "point": "Usage L14 · 建议",
+  "name": "Suggestions",
+  "lesson": 14,
+  "title": "建议 jiànyì n./v.",
+  "source": "Lesson 14 (slides), slide 16",
+  "explanation": [
+   "Suggestion (noun); to suggest (verb)."
+  ],
+  "patterns": [
+   {
+    "label": "Noun",
+    "formula": "有什么建议？ · 我有一个建议",
+    "examples": [
+     "你有什么建议？",
+     "我有一个建议，我们可以打车去参加晚会。"
+    ]
+   },
+   {
+    "label": "Verb",
+    "formula": "我建议 + person + V",
+    "examples": [
+     "我建议你表演话剧，话剧比唱歌有意思。"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "我建议你表演话剧。",
+    "pinyin": "Wǒ jiànyì nǐ biǎoyǎn huàjù.",
+    "es": "I suggest you perform a play."
+   }
+  ],
+  "notes": [],
+  "missing": false
+ },
+ {
+  "point": "Usage L14 · 这样",
+  "name": "“Like this” / “in that case”",
+  "lesson": 14,
+  "title": "这样 zhèyàng",
+  "source": "Lesson 14 (slides), slide 23",
+  "explanation": [
+   "In this way, like this. 这样吧 introduces a proposal."
+  ],
+  "patterns": [
+   {
+    "label": "Like this",
+    "formula": "这样 + V · 这样的 + N",
+    "examples": [
+     "你写错了，你应该这样写。",
+     "我想要这样的书，有很多图片。",
+     "你可以这样说：“谢谢你！”"
+    ]
+   },
+   {
+    "label": "Proposal",
+    "formula": "这样吧，…",
+    "examples": [
+     "这样吧，你们表演一个汉语话剧，怎么样？"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "你应该这样写。",
+    "pinyin": "Nǐ yīnggāi zhèyàng xiě.",
+    "es": "You should write it like this."
+   }
+  ],
+  "notes": [],
+  "missing": false
+ },
+ {
+  "point": "Usage L14 · 同意",
+  "name": "Agreeing",
+  "lesson": 14,
+  "title": "同意 tóngyì v.",
+  "source": "Lesson 14 (slides), slide 30",
+  "explanation": [
+   "To agree. 我同意 / 我不同意; 同意 + something (a plan, a suggestion, someone's words)."
+  ],
+  "patterns": [
+   {
+    "label": "Agree",
+    "formula": "（不）同意 + N",
+    "examples": [
+     "我们大家都同意这个计划。",
+     "他不同意这个观点。",
+     "我同意他的建议。"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "你们说得对，我同意。",
+    "pinyin": "Nǐmen shuō de duì, wǒ tóngyì.",
+    "es": "You're right, I agree."
+   }
+  ],
+  "notes": [
+   "计划 jìhuà: plan. 观点 guāndiǎn: point of view."
+  ],
+  "missing": false
+ },
+ {
+  "point": "Usage L14 · 提高 / 水平",
+  "name": "Improving your level",
+  "lesson": 14,
+  "title": "提高 tígāo v. · 水平 shuǐpíng n.",
+  "source": "Lesson 14 (slides), slides 26, 28",
+  "explanation": [
+   "提高: to improve, to raise. 水平: level, standard."
+  ],
+  "patterns": [
+   {
+    "label": "Improve a level",
+    "formula": "提高 + … + 水平",
+    "examples": [
+     "我正在努力提高我的汉语水平。",
+     "演话剧还能提高我们的口语水平。"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "你的汉语水平怎么样？",
+    "pinyin": "Nǐ de Hànyǔ shuǐpíng zěnmeyàng?",
+    "es": "What's your Chinese level like?"
+   },
+   {
+    "zh": "她的音乐水平比我的高。",
+    "pinyin": "Tā de yīnyuè shuǐpíng bǐ wǒ de gāo.",
+    "es": "Her musical level is higher than mine."
+   }
+  ],
+  "notes": [],
+  "missing": false
+ },
+ {
+  "point": "Usage L14 · 强 / 弱",
+  "name": "Strong vs. weak",
+  "lesson": 14,
+  "title": "强 qiáng / 弱 ruò adj.",
+  "source": "Lesson 14 (slides), slide 36",
+  "explanation": [
+   "强: strong, powerful; good at something. 弱: weak."
+  ],
+  "patterns": [
+   {
+    "label": "Strong / weak",
+    "formula": "…很强 · 比 + B + 强 · …比较弱",
+    "examples": [
+     "他的工作能力很强。",
+     "写剧本他比我强。",
+     "我的中文听力比较弱。"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "写剧本他一定又快又好，比咱们强。",
+    "pinyin": "",
+    "es": "He'll write the script fast and well, better than us."
+   }
+  ],
+  "notes": [],
+  "missing": false
+ },
+ {
+  "point": "Notes L14 · Greetings",
+  "name": "Greeting people you haven't seen",
+  "lesson": 14,
+  "title": "Daily greetings (3)",
+  "source": "Lesson 14 (slides), slides 2, 50, 56–57",
+  "explanation": [
+   "Ways to greet someone you haven't seen for a while, or meet by chance."
+  ],
+  "patterns": [
+   {
+    "label": "Greetings",
+    "formula": "好久不见 · 好久没见到你了 · 今天怎么有时间过来了？ · 太巧了！",
+    "examples": [
+     "小云，好久没见到你了，今天怎么有时间过来了？",
+     "太巧了！没想到在这儿见到你。"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "zh": "大为，是你啊。好久不见！",
+    "pinyin": "",
+    "es": "Dawei, it's you! Long time no see!"
+   }
+  ],
+  "notes": [],
   "missing": false
  }
 ]

@@ -4,18 +4,18 @@ Reference for the grammar exercises in the **Exercises** tab (`src/exercises.tsx
 `src/exercises.json`, explanations in `src/grammar.json`). Use it when writing new exercises
 so they keep the current difficulty level.
 
-The deck has 578 exercises over NPCR lessons 1–14. **"Say it in Chinese" is the type to favour**:
+The deck has 655 exercises over NPCR lessons 1–14. **"Say it in Chinese" is the type to favour**:
 it is the most challenging and the most rewarding (see below).
 
 | Type | Instruction shown | Mode | Count | The learner… |
 |---|---|---|---|---|
-| **Translate** | **Say it in Chinese** | `text` | 208 | **types the whole Chinese sentence for an English one** |
-| Situation | What would you say? | `text` | 29 | says what fits a described situation |
-| Fill in | Complete the sentence | `cloze` | 149 | types the missing word(s) in a Chinese sentence |
-| Transform | Turn it into a question / Make it negative / … | `text` | 37 | changes a Chinese sentence's form |
-| Correct | The sentence has a mistake. Correct it. | `text` | 73 | rewrites a Chinese sentence that has one mistake |
-| Order | Put the words in order | `tiles` | 39 | taps word tiles to build the sentence |
-| Choose | Choose the correct sentence / reading / word | `choice` / `text` | 36 | picks (or writes) the right option of a contrast |
+| **Translate** | **Say it in Chinese** | `text` | 251 | **types the whole Chinese sentence for an English one** |
+| Situation | What would you say? | `text` | 36 | says what fits a described situation |
+| Fill in | Complete the sentence | `cloze` | 161 | types the missing word(s) in a Chinese sentence |
+| Transform | Turn it into a question / Make it negative / … | `text` | 39 | changes a Chinese sentence's form |
+| Correct | The sentence has a mistake. Correct it. | `text` | 80 | rewrites a Chinese sentence that has one mistake |
+| Order | Put the words in order | `tiles` | 43 | taps word tiles to build the sentence |
+| Choose | Choose the correct sentence / reading / word | `choice` / `text` | 38 | picks (or writes) the right option of a contrast |
 | Read | Read aloud (pinyin) | `reveal` | 5 | reads a word with several readings, then self-grades |
 | Question | Answer | `reveal` | 2 | answers a meaning question, then self-grades |
 
@@ -27,7 +27,7 @@ to lean on. That is exactly what speaking and writing require, so these are the 
 most useful exercises. Every other type is a step towards them: Fill in, Order and Choose train
 recognition and single decisions; Transform and Correct train one change at a time.
 
-Today they are about a third of the deck (210 of 578, counting the two Choose items that
+Today they are about two fifths of the deck (253 of 655, counting the two Choose items that
 use the same instruction). When adding exercises, give them priority:
 
 - aim for about **40%** of each lesson to be "Say it in Chinese";
@@ -57,6 +57,13 @@ more covering the other four grammar points already in the lesson. Another 47, i
 后来 vs 以后, 穿 vs 戴, 趟, 聊天儿, 总是, 遇到/遇见, 大概, 方便, 坏/断, 接, 无聊, 顺利 and 走
 (23 of them "Say it in Chinese"). Existing exercise IDs stay unchanged so saved study sessions
 remain valid.
+
+Lesson 14 now has 92 exercises, including 46 "Say it in Chinese" items (50%). 77 of them
+(`L14n001`–`L14n077`) come from the lesson slides (`../../chino/leccion14.pptx`): more practice
+for the existing 比, 没有 and 或者/还是 points (whose grammar entries now include the slides);
+new points for 比 + 更/还, 比 + 多了 / an amount, 比 + V得, 还没（有）……呢 and 多……啊！;
+"Usage L14" points for 开, 打, 再说, 商量, 建议, 这样, 同意, 提高/水平 and 强/弱; and the
+dialogue's greetings.
 
 ## The types
 

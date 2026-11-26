@@ -14710,6 +14710,1832 @@
    "es": "After dinner I like to go for a walk in the park.",
    "rule": "走一走 / 走走 = take a short walk.",
    "note": ""
+  },
+  {
+   "id": "L14n001",
+   "lesson": 14,
+   "point": "“比”字句 · Comparison with 比 (inferred)",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "My younger sister is busier than me.",
+   "context": "",
+   "accepted": [
+    "我妹妹比我忙。",
+    "妹妹比我忙。"
+   ],
+   "answer": "我妹妹比我忙。",
+   "pinyin": "Wǒ mèimei bǐ wǒ máng.",
+   "es": "My younger sister is busier than me.",
+   "rule": "A + 比 + B + adjective, with no 很 before the adjective.",
+   "note": ""
+  },
+  {
+   "id": "L14n002",
+   "lesson": 14,
+   "point": "“比”字句 · Comparison with 比 (inferred)",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Chinese is harder than English.",
+   "context": "",
+   "accepted": [
+    "汉语比英语难。",
+    "中文比英语难。"
+   ],
+   "answer": "汉语比英语难。",
+   "pinyin": "Hànyǔ bǐ Yīngyǔ nán.",
+   "es": "Chinese is harder than English.",
+   "rule": "A + 比 + B + adjective.",
+   "note": ""
+  },
+  {
+   "id": "L14n003",
+   "lesson": 14,
+   "point": "“比”字句 · Comparison with 比 (inferred)",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "I think tai chi is more interesting than dancing.",
+   "context": "",
+   "accepted": [
+    "我觉得打太极拳比跳舞有意思。",
+    "我觉得太极拳比跳舞有意思。",
+    "打太极拳比跳舞有意思。",
+    "太极拳比跳舞有意思。"
+   ],
+   "answer": "我觉得打太极拳比跳舞有意思。",
+   "pinyin": "Wǒ juéde dǎ tàijíquán bǐ tiàowǔ yǒu yìsi.",
+   "es": "I think tai chi is more interesting than dancing.",
+   "rule": "Activities can be compared too: 打太极拳 + 比 + 跳舞 + adjective.",
+   "note": ""
+  },
+  {
+   "id": "L14n004",
+   "lesson": 14,
+   "point": "“比”字句 · Comparison with 比 (inferred)",
+   "type": "Correct",
+   "mode": "text",
+   "instruction": "The sentence has a mistake. Correct it.",
+   "prompt": "我的汉语好比你。",
+   "context": "",
+   "accepted": [
+    "我的汉语比你好。",
+    "我的汉语比你的好。"
+   ],
+   "answer": "我的汉语比你好。",
+   "pinyin": "Wǒ de Hànyǔ bǐ nǐ hǎo.",
+   "es": "My Chinese is better than yours.",
+   "rule": "比 + B comes before the adjective: A 比 B 好, not *A 好比 B.",
+   "note": ""
+  },
+  {
+   "id": "L14n005",
+   "lesson": 14,
+   "point": "“比”字句 · Comparison with 比 (inferred)",
+   "type": "Order",
+   "mode": "tiles",
+   "instruction": "Put the words in order",
+   "prompt": "比 / 这本书 / 有意思 / 那本书",
+   "context": "This book is more interesting than that one.",
+   "tiles": [
+    "比",
+    "这本书",
+    "有意思",
+    "那本书"
+   ],
+   "accepted": [
+    "这本书比那本书有意思。"
+   ],
+   "answer": "这本书比那本书有意思。",
+   "pinyin": "Zhè běn shū bǐ nà běn shū yǒu yìsi.",
+   "es": "This book is more interesting than that one.",
+   "rule": "A + 比 + B + adjective.",
+   "note": ""
+  },
+  {
+   "id": "L14n006",
+   "lesson": 14,
+   "point": "“比”字句 · Comparison with 比 (inferred)",
+   "type": "Choose",
+   "mode": "choice",
+   "instruction": "Choose the correct sentence",
+   "prompt": "Xiaoyun is busier than him.",
+   "context": "",
+   "options": [
+    "小云比他忙。",
+    "小云比他很忙。",
+    "小云忙比他。"
+   ],
+   "accepted": [
+    "小云比他忙。"
+   ],
+   "answer": "小云比他忙。",
+   "pinyin": "Xiǎoyún bǐ tā máng.",
+   "es": "Xiaoyun is busier than him.",
+   "rule": "No 很 in a 比 sentence, and 比 + B goes before the adjective.",
+   "note": ""
+  },
+  {
+   "id": "L14n007",
+   "lesson": 14,
+   "point": "比 + 更 / 还 · Even more",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Today is even colder than yesterday.",
+   "context": "",
+   "accepted": [
+    "今天比昨天还冷。",
+    "今天比昨天更冷。"
+   ],
+   "answer": "今天比昨天还冷。",
+   "pinyin": "Jīntiān bǐ zuótiān hái lěng.",
+   "es": "Today is even colder than yesterday.",
+   "rule": "A + 比 + B + 还 / 更 + adjective = even more…",
+   "note": ""
+  },
+  {
+   "id": "L14n008",
+   "lesson": 14,
+   "point": "比 + 更 / 还 · Even more",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "He likes Chinese even more than I do.",
+   "context": "",
+   "accepted": [
+    "他比我更喜欢中文。",
+    "他比我更喜欢汉语。",
+    "他比我还喜欢中文。",
+    "他比我还喜欢汉语。"
+   ],
+   "answer": "他比我更喜欢中文。",
+   "pinyin": "Tā bǐ wǒ gèng xǐhuan Zhōngwén.",
+   "es": "He likes Chinese even more than I do.",
+   "rule": "更 / 还 also go before verbs of liking: 比我更喜欢.",
+   "note": ""
+  },
+  {
+   "id": "L14n009",
+   "lesson": 14,
+   "point": "比 + 更 / 还 · Even more",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Shanghai might have even more malls than Beijing.",
+   "context": "",
+   "accepted": [
+    "上海的商场可能比北京的还多。",
+    "上海的商场可能比北京的更多。",
+    "上海的商场可能比北京还多。",
+    "上海的商场可能比北京更多。",
+    "上海商场可能比北京的还多。",
+    "上海商场可能比北京的更多。",
+    "上海商场可能比北京还多。",
+    "上海商场可能比北京更多。"
+   ],
+   "answer": "上海的商场可能比北京的还多。",
+   "pinyin": "Shànghǎi de shāngchǎng kěnéng bǐ Běijīng de hái duō.",
+   "es": "Shanghai might have even more malls than Beijing.",
+   "rule": "比 + B + 还 / 更 + adjective; 北京的 = Beijing's (malls).",
+   "note": ""
+  },
+  {
+   "id": "L14n010",
+   "lesson": 14,
+   "point": "比 + 更 / 还 · Even more",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "听说明天会下雪，比今天"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "冷。"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "更",
+     "hint": "",
+     "alternatives": [
+      "还"
+     ]
+    }
+   ],
+   "answer": "听说明天会下雪，比今天更冷。",
+   "pinyin": "Tīngshuō míngtiān huì xià xuě, bǐ jīntiān gèng lěng.",
+   "es": "I heard it'll snow tomorrow; it'll be even colder than today.",
+   "rule": "更 / 还 before the adjective = even more.",
+   "note": ""
+  },
+  {
+   "id": "L14n011",
+   "lesson": 14,
+   "point": "比 + 更 / 还 · Even more",
+   "type": "Correct",
+   "mode": "text",
+   "instruction": "The sentence has a mistake. Correct it.",
+   "prompt": "今天比昨天更冷多了。",
+   "context": "",
+   "accepted": [
+    "今天比昨天冷多了。",
+    "今天比昨天更冷。",
+    "今天比昨天还冷。"
+   ],
+   "answer": "今天比昨天冷多了。",
+   "pinyin": "Jīntiān bǐ zuótiān lěng duō le.",
+   "es": "Today is much colder than yesterday.",
+   "rule": "Use either 更 / 还 before the adjective or 多了 after it, not both.",
+   "note": ""
+  },
+  {
+   "id": "L14n012",
+   "lesson": 14,
+   "point": "比 + Adj + 多了 / amount · How much more",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Today is much warmer than yesterday.",
+   "context": "",
+   "accepted": [
+    "今天比昨天暖和多了。",
+    "今天比昨天暖和得多。"
+   ],
+   "answer": "今天比昨天暖和多了。",
+   "pinyin": "Jīntiān bǐ zuótiān nuǎnhuo duō le.",
+   "es": "Today is much warmer than yesterday.",
+   "rule": "A + 比 + B + adjective + 多了 = much more…",
+   "note": ""
+  },
+  {
+   "id": "L14n013",
+   "lesson": 14,
+   "point": "比 + Adj + 多了 / amount · How much more",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "I'm three years older than my younger brother.",
+   "context": "",
+   "accepted": [
+    "我比弟弟大三岁。",
+    "我比我弟弟大三岁。"
+   ],
+   "answer": "我比弟弟大三岁。",
+   "pinyin": "Wǒ bǐ dìdi dà sān suì.",
+   "es": "I'm three years older than my younger brother.",
+   "rule": "The difference goes after the adjective: 大三岁.",
+   "note": ""
+  },
+  {
+   "id": "L14n014",
+   "lesson": 14,
+   "point": "比 + Adj + 多了 / amount · How much more",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "This book is twenty kuai more expensive than that one.",
+   "context": "",
+   "accepted": [
+    "这本书比那本书贵二十块钱。",
+    "这本书比那本书贵二十块。",
+    "这本书比那本书贵20块钱。",
+    "这本书比那本书贵20块。",
+    "这本书比那本贵二十块钱。",
+    "这本书比那本贵二十块。",
+    "这本书比那本贵20块钱。",
+    "这本书比那本贵20块。"
+   ],
+   "answer": "这本书比那本书贵二十块钱。",
+   "pinyin": "Zhè běn shū bǐ nà běn shū guì èrshí kuài qián.",
+   "es": "This book is twenty kuai more expensive than that one.",
+   "rule": "A + 比 + B + adjective + amount: 贵二十块.",
+   "note": ""
+  },
+  {
+   "id": "L14n015",
+   "lesson": 14,
+   "point": "比 + Adj + 多了 / amount · How much more",
+   "type": "Order",
+   "mode": "tiles",
+   "instruction": "Put the words in order",
+   "prompt": "你的汉语 / 比 / 好多了 / 我",
+   "context": "Your Chinese is much better than mine.",
+   "tiles": [
+    "你的汉语",
+    "比",
+    "好多了",
+    "我"
+   ],
+   "accepted": [
+    "你的汉语比我好多了。"
+   ],
+   "answer": "你的汉语比我好多了。",
+   "pinyin": "Nǐ de Hànyǔ bǐ wǒ hǎo duō le.",
+   "es": "Your Chinese is much better than mine.",
+   "rule": "多了 goes after the adjective.",
+   "note": ""
+  },
+  {
+   "id": "L14n016",
+   "lesson": 14,
+   "point": "比 + Adj + 多了 / amount · How much more",
+   "type": "Correct",
+   "mode": "text",
+   "instruction": "The sentence has a mistake. Correct it.",
+   "prompt": "这件衣服比那件二十块贵。",
+   "context": "",
+   "accepted": [
+    "这件衣服比那件贵二十块。",
+    "这件衣服比那件贵二十块钱。"
+   ],
+   "answer": "这件衣服比那件贵二十块。",
+   "pinyin": "Zhè jiàn yīfu bǐ nà jiàn guì èrshí kuài.",
+   "es": "This piece of clothing is twenty kuai more expensive than that one.",
+   "rule": "The amount comes after the adjective: 贵二十块, not *二十块贵.",
+   "note": ""
+  },
+  {
+   "id": "L14n017",
+   "lesson": 14,
+   "point": "比 + Adj + 多了 / amount · How much more",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "唱歌比演话剧容易"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "。"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "多了",
+     "hint": "",
+     "alternatives": [
+      "得多"
+     ]
+    }
+   ],
+   "answer": "唱歌比演话剧容易多了。",
+   "pinyin": "Chànggē bǐ yǎn huàjù róngyì duō le.",
+   "es": "Singing is much easier than acting in a play.",
+   "rule": "Adjective + 多了 = much more…",
+   "note": ""
+  },
+  {
+   "id": "L14n018",
+   "lesson": 14,
+   "point": "比 + V得 + Adj · Comparing actions",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "He speaks more fluently than me.",
+   "context": "",
+   "accepted": [
+    "他比我说得流利。",
+    "他说得比我流利。"
+   ],
+   "answer": "他比我说得流利。",
+   "pinyin": "Tā bǐ wǒ shuō de liúlì.",
+   "es": "He speaks more fluently than me.",
+   "rule": "A + 比 + B + V得 + adjective, or A + V得 + 比 + B + adjective.",
+   "note": ""
+  },
+  {
+   "id": "L14n019",
+   "lesson": 14,
+   "point": "比 + V得 + Adj · Comparing actions",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "My younger sister gets up earlier than me.",
+   "context": "",
+   "accepted": [
+    "我妹妹比我起得早。",
+    "我妹妹起得比我早。",
+    "妹妹比我起得早。",
+    "妹妹起得比我早。"
+   ],
+   "answer": "我妹妹比我起得早。",
+   "pinyin": "Wǒ mèimei bǐ wǒ qǐ de zǎo.",
+   "es": "My younger sister gets up earlier than me.",
+   "rule": "比 + B can go before the verb or after 得.",
+   "note": ""
+  },
+  {
+   "id": "L14n020",
+   "lesson": 14,
+   "point": "比 + V得 + Adj · Comparing actions",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "I think you speak Chinese better than me.",
+   "context": "",
+   "accepted": [
+    "我觉得你汉语说得比我好。",
+    "我觉得你说得比我好。",
+    "你汉语说得比我好。",
+    "你说得比我好。",
+    "我觉得你汉语比我说得好。",
+    "我觉得你比我说得好。",
+    "你汉语比我说得好。",
+    "你比我说得好。",
+    "我觉得你说汉语说得比我好。",
+    "你说汉语说得比我好。",
+    "我觉得你比我汉语说得好。",
+    "你比我汉语说得好。"
+   ],
+   "answer": "我觉得你汉语说得比我好。",
+   "pinyin": "Wǒ juéde nǐ Hànyǔ shuō de bǐ wǒ hǎo.",
+   "es": "I think you speak Chinese better than me.",
+   "rule": "With an object, put it first (你汉语说得…) or repeat the verb (说汉语说得…).",
+   "note": ""
+  },
+  {
+   "id": "L14n021",
+   "lesson": 14,
+   "point": "比 + V得 + Adj · Comparing actions",
+   "type": "Correct",
+   "mode": "text",
+   "instruction": "The sentence has a mistake. Correct it.",
+   "prompt": "他写比我得快。",
+   "context": "",
+   "accepted": [
+    "他写得比我快。",
+    "他比我写得快。"
+   ],
+   "answer": "他写得比我快。",
+   "pinyin": "Tā xiě de bǐ wǒ kuài.",
+   "es": "He writes faster than me.",
+   "rule": "得 comes right after the verb: 写得比我快 or 比我写得快.",
+   "note": ""
+  },
+  {
+   "id": "L14n022",
+   "lesson": 14,
+   "point": "比 + V得 + Adj · Comparing actions",
+   "type": "Order",
+   "mode": "tiles",
+   "instruction": "Put the words in order",
+   "prompt": "比 / 我 / 学得 / 你 / 好",
+   "context": "You learn better than me.",
+   "tiles": [
+    "比",
+    "我",
+    "学得",
+    "你",
+    "好"
+   ],
+   "accepted": [
+    "你比我学得好。",
+    "你学得比我好。"
+   ],
+   "answer": "你比我学得好。",
+   "pinyin": "Nǐ bǐ wǒ xué de hǎo.",
+   "es": "You learn better than me.",
+   "rule": "比 + B goes before the verb or after 得.",
+   "note": ""
+  },
+  {
+   "id": "L14n023",
+   "lesson": 14,
+   "point": "Comparison with 没有 (inferred)",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Chinese isn't as hard as Spanish.",
+   "context": "",
+   "accepted": [
+    "中文没有西班牙语难。",
+    "中文没有西班牙语那么难。",
+    "中文没有西班牙语这么难。",
+    "汉语没有西班牙语难。",
+    "汉语没有西班牙语那么难。",
+    "汉语没有西班牙语这么难。"
+   ],
+   "answer": "中文没有西班牙语难。",
+   "pinyin": "Zhōngwén méiyǒu Xībānyáyǔ nán.",
+   "es": "Chinese isn't as hard as Spanish.",
+   "rule": "A + 没有 + B + adjective = A is not as … as B.",
+   "note": ""
+  },
+  {
+   "id": "L14n024",
+   "lesson": 14,
+   "point": "Comparison with 没有 (inferred)",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Taking the train isn't as convenient as taking the high-speed train.",
+   "context": "",
+   "accepted": [
+    "坐火车没有坐高铁方便。",
+    "坐火车没有坐高铁那么方便。",
+    "坐火车没有高铁方便。",
+    "坐火车没有高铁那么方便。"
+   ],
+   "answer": "坐火车没有坐高铁方便。",
+   "pinyin": "Zuò huǒchē méiyǒu zuò gāotiě fāngbiàn.",
+   "es": "Taking the train isn't as convenient as taking the high-speed train.",
+   "rule": "A + 没有 + B + adjective.",
+   "note": ""
+  },
+  {
+   "id": "L14n025",
+   "lesson": 14,
+   "point": "Comparison with 没有 (inferred)",
+   "type": "Transform",
+   "mode": "text",
+   "instruction": "Make it negative",
+   "prompt": "上午比下午忙。",
+   "context": "",
+   "accepted": [
+    "上午没有下午忙。",
+    "上午没有下午那么忙。"
+   ],
+   "answer": "上午没有下午忙。",
+   "pinyin": "Shàngwǔ méiyǒu xiàwǔ máng.",
+   "es": "The morning isn't as busy as the afternoon.",
+   "rule": "A 比 B + adj becomes A 没有 B + adj.",
+   "note": ""
+  },
+  {
+   "id": "L14n026",
+   "lesson": 14,
+   "point": "Comparison with 没有 (inferred)",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Is today as cold as yesterday?",
+   "context": "",
+   "accepted": [
+    "今天有昨天冷吗？",
+    "今天有昨天那么冷吗？"
+   ],
+   "answer": "今天有昨天冷吗？",
+   "pinyin": "Jīntiān yǒu zuótiān lěng ma?",
+   "es": "Is today as cold as yesterday?",
+   "rule": "To ask “as … as?”, use 有: A + 有 + B + adjective + 吗？",
+   "note": ""
+  },
+  {
+   "id": "L14n027",
+   "lesson": 14,
+   "point": "Comparison with 没有 (inferred)",
+   "type": "Correct",
+   "mode": "text",
+   "instruction": "The sentence has a mistake. Correct it.",
+   "prompt": "这个课本比那个不好。",
+   "context": "",
+   "accepted": [
+    "这个课本没有那个好。",
+    "这个课本没有那个那么好。",
+    "这个课本没有那个课本好。",
+    "这个课本没有那个课本那么好。"
+   ],
+   "answer": "这个课本没有那个好。",
+   "pinyin": "Zhège kèběn méiyǒu nàge hǎo.",
+   "es": "This textbook isn't as good as that one.",
+   "rule": "Don't put 不 in a 比 sentence; say A 没有 B + adjective.",
+   "note": ""
+  },
+  {
+   "id": "L14n028",
+   "lesson": 14,
+   "point": "或者 / 还是 (inferred)",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "你想吃苹果，"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "橙子？"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "还是",
+     "hint": ""
+    }
+   ],
+   "answer": "你想吃苹果，还是橙子？",
+   "pinyin": "Nǐ xiǎng chī píngguǒ, háishi chéngzi?",
+   "es": "Do you want an apple or an orange?",
+   "rule": "In a question offering a choice, “or” is 还是.",
+   "note": ""
+  },
+  {
+   "id": "L14n029",
+   "lesson": 14,
+   "point": "或者 / 还是 (inferred)",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "我们今天可以去看电影，"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "去爬山。"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "或者",
+     "hint": ""
+    }
+   ],
+   "answer": "我们今天可以去看电影，或者去爬山。",
+   "pinyin": "Wǒmen jīntiān kěyǐ qù kàn diànyǐng, huòzhě qù pá shān.",
+   "es": "Today we could go to a film or go hiking.",
+   "rule": "In a statement, “or” is 或者.",
+   "note": ""
+  },
+  {
+   "id": "L14n030",
+   "lesson": 14,
+   "point": "或者 / 还是 (inferred)",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Tomorrow I'll take the bus or the subway to school.",
+   "context": "",
+   "accepted": [
+    "明天我坐公交车或者地铁去学校。",
+    "明天我坐公交车或者坐地铁去学校。",
+    "我明天坐公交车或者地铁去学校。",
+    "我明天坐公交车或者坐地铁去学校。"
+   ],
+   "answer": "明天我坐公交车或者地铁去学校。",
+   "pinyin": "Míngtiān wǒ zuò gōngjiāochē huòzhě dìtiě qù xuéxiào.",
+   "es": "Tomorrow I'll take the bus or the subway to school.",
+   "rule": "Statement: 或者.",
+   "note": ""
+  },
+  {
+   "id": "L14n031",
+   "lesson": 14,
+   "point": "或者 / 还是 (inferred)",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Are you taking the bus or the subway to school tomorrow?",
+   "context": "",
+   "accepted": [
+    "明天你坐公交车还是地铁去学校？",
+    "明天你坐公交车还是坐地铁去学校？",
+    "你明天坐公交车还是地铁去学校？",
+    "你明天坐公交车还是坐地铁去学校？"
+   ],
+   "answer": "明天你坐公交车还是地铁去学校？",
+   "pinyin": "Míngtiān nǐ zuò gōngjiāochē háishi dìtiě qù xuéxiào?",
+   "es": "Are you taking the bus or the subway to school tomorrow?",
+   "rule": "Question asking which one: 还是.",
+   "note": ""
+  },
+  {
+   "id": "L14n032",
+   "lesson": 14,
+   "point": "或者 / 还是 (inferred)",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Do you like tea or coffee?",
+   "context": "",
+   "accepted": [
+    "你喜欢喝茶还是喝咖啡？",
+    "你喜欢喝茶还是咖啡？"
+   ],
+   "answer": "你喜欢喝茶还是喝咖啡？",
+   "pinyin": "Nǐ xǐhuan hē chá háishi hē kāfēi?",
+   "es": "Do you like tea or coffee?",
+   "rule": "Asking someone to choose: 还是.",
+   "note": ""
+  },
+  {
+   "id": "L14n033",
+   "lesson": 14,
+   "point": "或者 / 还是 (inferred)",
+   "type": "Choose",
+   "mode": "choice",
+   "instruction": "Choose the correct sentence",
+   "prompt": "You can go today or tomorrow.",
+   "context": "",
+   "options": [
+    "你可以今天或者明天去。",
+    "你可以今天还是明天去。"
+   ],
+   "accepted": [
+    "你可以今天或者明天去。"
+   ],
+   "answer": "你可以今天或者明天去。",
+   "pinyin": "Nǐ kěyǐ jīntiān huòzhě míngtiān qù.",
+   "es": "You can go today or tomorrow.",
+   "rule": "This is a statement, not a question, so “or” is 或者.",
+   "note": ""
+  },
+  {
+   "id": "L14n034",
+   "lesson": 14,
+   "point": "还没（有）……呢 · Not yet",
+   "type": "Situation",
+   "mode": "text",
+   "instruction": "What would you say?",
+   "prompt": "A friend asks if you've eaten. Say you haven't yet.",
+   "context": "",
+   "accepted": [
+    "我还没吃呢。",
+    "我还没吃饭呢。",
+    "我还没有吃呢。",
+    "我还没有吃饭呢。",
+    "还没吃呢。",
+    "还没吃饭呢。",
+    "还没有吃呢。",
+    "还没有吃饭呢。",
+    "还没呢。"
+   ],
+   "answer": "我还没吃呢。",
+   "pinyin": "Wǒ hái méi chī ne.",
+   "es": "I haven't eaten yet.",
+   "rule": "还没（有）+ V + 呢 = not yet (but it's expected).",
+   "note": ""
+  },
+  {
+   "id": "L14n035",
+   "lesson": 14,
+   "point": "还没（有）……呢 · Not yet",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "He hasn't arrived yet.",
+   "context": "",
+   "accepted": [
+    "他还没到呢。",
+    "他还没来呢。",
+    "他还没有到呢。",
+    "他还没有来呢。"
+   ],
+   "answer": "他还没到呢。",
+   "pinyin": "Tā hái méi dào ne.",
+   "es": "He hasn't arrived yet.",
+   "rule": "S + 还没（有）+ V + 呢.",
+   "note": ""
+  },
+  {
+   "id": "L14n036",
+   "lesson": 14,
+   "point": "还没（有）……呢 · Not yet",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "I haven't bought the tickets yet.",
+   "context": "",
+   "accepted": [
+    "我还没买票呢。",
+    "我还没有买票呢。"
+   ],
+   "answer": "我还没买票呢。",
+   "pinyin": "Wǒ hái méi mǎi piào ne.",
+   "es": "I haven't bought the tickets yet.",
+   "rule": "S + 还没（有）+ V + O + 呢.",
+   "note": ""
+  },
+  {
+   "id": "L14n037",
+   "lesson": 14,
+   "point": "还没（有）……呢 · Not yet",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "It's already eight, but my younger brother still hasn't got up.",
+   "context": "",
+   "accepted": [
+    "已经八点了，我弟弟还没起床呢。",
+    "已经八点了，我弟弟还没起床。",
+    "已经八点了，我弟弟还没有起床呢。",
+    "已经八点了，我弟弟还没有起床。",
+    "已经八点了，弟弟还没起床呢。",
+    "已经八点了，弟弟还没起床。",
+    "已经八点了，弟弟还没有起床呢。",
+    "已经八点了，弟弟还没有起床。",
+    "已经八点了，可是我弟弟还没起床呢。",
+    "已经八点了，可是我弟弟还没起床。",
+    "已经八点了，可是我弟弟还没有起床呢。",
+    "已经八点了，可是我弟弟还没有起床。",
+    "已经八点了，可是弟弟还没起床呢。",
+    "已经八点了，可是弟弟还没起床。",
+    "已经八点了，可是弟弟还没有起床呢。",
+    "已经八点了，可是弟弟还没有起床。",
+    "已经八点了，但是我弟弟还没起床呢。",
+    "已经八点了，但是我弟弟还没起床。",
+    "已经八点了，但是我弟弟还没有起床呢。",
+    "已经八点了，但是我弟弟还没有起床。",
+    "已经八点了，但是弟弟还没起床呢。",
+    "已经八点了，但是弟弟还没起床。",
+    "已经八点了，但是弟弟还没有起床呢。",
+    "已经八点了，但是弟弟还没有起床。"
+   ],
+   "answer": "已经八点了，我弟弟还没起床呢。",
+   "pinyin": "Yǐjīng bā diǎn le, wǒ dìdi hái méi qǐchuáng ne.",
+   "es": "It's already eight, but my younger brother still hasn't got up.",
+   "rule": "还没 + V + 呢: something expected hasn't happened yet.",
+   "note": ""
+  },
+  {
+   "id": "L14n038",
+   "lesson": 14,
+   "point": "还没（有）……呢 · Not yet",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "We've been discussing it for two days and still haven't decided.",
+   "context": "",
+   "accepted": [
+    "我们商量了两天，还没决定呢。",
+    "我们商量了两天，还没有决定呢。",
+    "我们商量了两天，我们还没决定呢。",
+    "我们商量了两天，我们还没有决定呢。"
+   ],
+   "answer": "我们商量了两天，还没决定呢。",
+   "pinyin": "Wǒmen shāngliang le liǎng tiān, hái méi juédìng ne.",
+   "es": "We've been discussing it for two days and still haven't decided.",
+   "rule": "还没 + V + 呢 = still not…",
+   "note": ""
+  },
+  {
+   "id": "L14n039",
+   "lesson": 14,
+   "point": "还没（有）……呢 · Not yet",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "他们"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "订机票呢！"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "还没",
+     "hint": "",
+     "alternatives": [
+      "还没有"
+     ]
+    }
+   ],
+   "answer": "他们还没订机票呢！",
+   "pinyin": "Tāmen hái méi dìng jīpiào ne!",
+   "es": "They still haven't booked the plane tickets!",
+   "rule": "还没（有）+ V + 呢.",
+   "note": ""
+  },
+  {
+   "id": "L14n040",
+   "lesson": 14,
+   "point": "还没（有）……呢 · Not yet",
+   "type": "Correct",
+   "mode": "text",
+   "instruction": "The sentence has a mistake. Correct it.",
+   "prompt": "我还不吃饭呢。",
+   "context": "",
+   "accepted": [
+    "我还没吃饭呢。",
+    "我还没有吃饭呢。"
+   ],
+   "answer": "我还没吃饭呢。",
+   "pinyin": "Wǒ hái méi chī fàn ne.",
+   "es": "I haven't eaten yet.",
+   "rule": "For “not yet” use 还没, not 还不.",
+   "note": ""
+  },
+  {
+   "id": "L14n041",
+   "lesson": 14,
+   "point": "多……啊！ · Exclamations",
+   "type": "Transform",
+   "mode": "text",
+   "instruction": "Turn it into an exclamation: “How …!”",
+   "prompt": "这个蛋糕很好吃。",
+   "context": "",
+   "accepted": [
+    "这个蛋糕多好吃啊！",
+    "这个蛋糕多好吃呀！"
+   ],
+   "answer": "这个蛋糕多好吃啊！",
+   "pinyin": "Zhège dàngāo duō hǎochī a!",
+   "es": "How delicious this cake is!",
+   "rule": "多 + adjective + 啊！ = How …!",
+   "note": ""
+  },
+  {
+   "id": "L14n042",
+   "lesson": 14,
+   "point": "多……啊！ · Exclamations",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "How lively it is here!",
+   "context": "",
+   "accepted": [
+    "这里多热闹啊！",
+    "这里多热闹呀！",
+    "这儿多热闹啊！",
+    "这儿多热闹呀！"
+   ],
+   "answer": "这里多热闹啊！",
+   "pinyin": "Zhèlǐ duō rènao a!",
+   "es": "How lively it is here!",
+   "rule": "多 + adjective + 啊！",
+   "note": ""
+  },
+  {
+   "id": "L14n043",
+   "lesson": 14,
+   "point": "多……啊！ · Exclamations",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "How much he likes you!",
+   "context": "",
+   "accepted": [
+    "他多喜欢你啊！",
+    "他多喜欢你呀！"
+   ],
+   "answer": "他多喜欢你啊！",
+   "pinyin": "Tā duō xǐhuan nǐ a!",
+   "es": "How much he likes you!",
+   "rule": "多 + verb of feeling + 啊！ also works.",
+   "note": ""
+  },
+  {
+   "id": "L14n044",
+   "lesson": 14,
+   "point": "多……啊！ · Exclamations",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "How good your Chinese is!",
+   "context": "",
+   "accepted": [
+    "你的汉语多好啊！",
+    "你的汉语多好呀！",
+    "你汉语多好啊！",
+    "你汉语多好呀！",
+    "你的中文多好啊！",
+    "你的中文多好呀！",
+    "你中文多好啊！",
+    "你中文多好呀！"
+   ],
+   "answer": "你的汉语多好啊！",
+   "pinyin": "Nǐ de Hànyǔ duō hǎo a!",
+   "es": "How good your Chinese is!",
+   "rule": "多 + adjective + 啊！",
+   "note": ""
+  },
+  {
+   "id": "L14n045",
+   "lesson": 14,
+   "point": "多……啊！ · Exclamations",
+   "type": "Situation",
+   "mode": "text",
+   "instruction": "What would you say?",
+   "prompt": "A friend suggests writing a short play about your lives in China. Say how interesting that would be!",
+   "context": "",
+   "accepted": [
+    "多有意思啊！",
+    "多有意思呀！",
+    "这多有意思啊！",
+    "这多有意思呀！",
+    "那多有意思啊！",
+    "那多有意思呀！"
+   ],
+   "answer": "多有意思啊！",
+   "pinyin": "Duō yǒu yìsi a!",
+   "es": "How interesting that would be!",
+   "rule": "多 + adjective + 啊！ expresses strong feeling.",
+   "note": ""
+  },
+  {
+   "id": "L14n046",
+   "lesson": 14,
+   "point": "多……啊！ · Exclamations",
+   "type": "Order",
+   "mode": "tiles",
+   "instruction": "Put the words in order",
+   "prompt": "多 / 啊 / 难 / 写剧本",
+   "context": "How hard it is to write a script!",
+   "tiles": [
+    "多",
+    "啊",
+    "难",
+    "写剧本"
+   ],
+   "accepted": [
+    "写剧本多难啊！"
+   ],
+   "answer": "写剧本多难啊！",
+   "pinyin": "Xiě jùběn duō nán a!",
+   "es": "How hard it is to write a script!",
+   "rule": "多 + adjective + 啊 closes the sentence.",
+   "note": ""
+  },
+  {
+   "id": "L14n047",
+   "lesson": 14,
+   "point": "Usage L14 · 开",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "听说今年咱们学校的留学生晚会六月才"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "。"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "开",
+     "hint": ""
+    }
+   ],
+   "answer": "听说今年咱们学校的留学生晚会六月才开。",
+   "pinyin": "Tīngshuō jīnnián zánmen xuéxiào de liúxuéshēng wǎnhuì liù yuè cái kāi.",
+   "es": "I heard our school's international students' party won't be held until June this year.",
+   "rule": "开 + event = hold: 开晚会, 开会.",
+   "note": ""
+  },
+  {
+   "id": "L14n048",
+   "lesson": 14,
+   "point": "Usage L14 · 开",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Could you turn on the light?",
+   "context": "",
+   "accepted": [
+    "你能开灯吗？",
+    "你能开一下灯吗？",
+    "你能把灯打开吗？",
+    "你可以开灯吗？",
+    "你可以开一下灯吗？",
+    "你可以把灯打开吗？",
+    "请开灯。",
+    "请开一下灯。"
+   ],
+   "answer": "你能开灯吗？",
+   "pinyin": "Nǐ néng kāi dēng ma?",
+   "es": "Could you turn on the light?",
+   "rule": "开灯 = turn on the light.",
+   "note": ""
+  },
+  {
+   "id": "L14n049",
+   "lesson": 14,
+   "point": "Usage L14 · 开",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "We have a meeting this afternoon.",
+   "context": "",
+   "accepted": [
+    "我们今天下午开会。",
+    "我们今天下午要开会。",
+    "今天下午我们开会。",
+    "今天下午我们要开会。",
+    "我们下午开会。",
+    "我们下午要开会。",
+    "下午我们开会。",
+    "下午我们要开会。"
+   ],
+   "answer": "我们今天下午开会。",
+   "pinyin": "Wǒmen jīntiān xiàwǔ kāi huì.",
+   "es": "We have a meeting this afternoon.",
+   "rule": "开会 = have / hold a meeting.",
+   "note": ""
+  },
+  {
+   "id": "L14n050",
+   "lesson": 14,
+   "point": "Usage L14 · 开",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "He likes to joke around.",
+   "context": "",
+   "accepted": [
+    "他喜欢开玩笑。",
+    "他很喜欢开玩笑。"
+   ],
+   "answer": "他喜欢开玩笑。",
+   "pinyin": "Tā xǐhuan kāi wánxiào.",
+   "es": "He likes to joke around.",
+   "rule": "开玩笑 = make a joke.",
+   "note": ""
+  },
+  {
+   "id": "L14n051",
+   "lesson": 14,
+   "point": "Usage L14 · 打",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "I play basketball every weekend.",
+   "context": "",
+   "accepted": [
+    "我每个周末都打篮球。",
+    "我每个周末打篮球。",
+    "每个周末我都打篮球。",
+    "每个周末我打篮球。",
+    "我周末都打篮球。",
+    "我周末打篮球。"
+   ],
+   "answer": "我每个周末都打篮球。",
+   "pinyin": "Wǒ měi ge zhōumò dōu dǎ lánqiú.",
+   "es": "I play basketball every weekend.",
+   "rule": "打 + ball game: 打篮球.",
+   "note": ""
+  },
+  {
+   "id": "L14n052",
+   "lesson": 14,
+   "point": "Usage L14 · 打",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "The mall is having a sale.",
+   "context": "",
+   "accepted": [
+    "商场在打折。",
+    "商场在打折呢。",
+    "商场正在打折。",
+    "商场正在打折呢。",
+    "商场打折。",
+    "商场打折呢。"
+   ],
+   "answer": "商场在打折。",
+   "pinyin": "Shāngchǎng zài dǎzhé.",
+   "es": "The mall is having a sale.",
+   "rule": "打折 = give a discount, be on sale.",
+   "note": ""
+  },
+  {
+   "id": "L14n053",
+   "lesson": 14,
+   "point": "Usage L14 · 打",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "我给他"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "电话。"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "打",
+     "hint": ""
+    }
+   ],
+   "answer": "我给他打电话。",
+   "pinyin": "Wǒ gěi tā dǎ diànhuà.",
+   "es": "I'll give him a call.",
+   "rule": "给 + person + 打电话 = phone someone.",
+   "note": ""
+  },
+  {
+   "id": "L14n054",
+   "lesson": 14,
+   "point": "Usage L14 · 打",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "我每天早上去公园"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "太极拳。"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "打",
+     "hint": ""
+    }
+   ],
+   "answer": "我每天早上去公园打太极拳。",
+   "pinyin": "Wǒ měi tiān zǎoshang qù gōngyuán dǎ tàijíquán.",
+   "es": "Every morning I go to the park to do tai chi.",
+   "rule": "Tai chi is “hit”: 打太极拳.",
+   "note": ""
+  },
+  {
+   "id": "L14n055",
+   "lesson": 14,
+   "point": "Usage L14 · 再说",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Don't go, it's too cold. Besides, it's late now.",
+   "context": "",
+   "accepted": [
+    "别去了，太冷了，再说，现在也晚了。",
+    "别去了，太冷了，再说，现在也很晚了。",
+    "别去了，太冷了，再说，现在也太晚了。",
+    "别去了，太冷了，再说，现在晚了。",
+    "别去了，太冷了，再说，现在很晚了。",
+    "别去了，太冷了，再说，现在太晚了。",
+    "别去了，天太冷了，再说，现在也晚了。",
+    "别去了，天太冷了，再说，现在也很晚了。",
+    "别去了，天太冷了，再说，现在也太晚了。",
+    "别去了，天太冷了，再说，现在晚了。",
+    "别去了，天太冷了，再说，现在很晚了。",
+    "别去了，天太冷了，再说，现在太晚了。"
+   ],
+   "answer": "别去了，太冷了，再说，现在也晚了。",
+   "pinyin": "Bié qù le, tài lěng le, zàishuō, xiànzài yě wǎn le.",
+   "es": "Don't go, it's too cold. Besides, it's late now.",
+   "rule": "再说 = besides, what's more (adds another reason).",
+   "note": ""
+  },
+  {
+   "id": "L14n056",
+   "lesson": 14,
+   "point": "Usage L14 · 再说",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "I'm busy right now; let's talk about it next time.",
+   "context": "",
+   "accepted": [
+    "我现在很忙，我们下次再说吧。",
+    "我现在很忙，咱们下次再说吧。",
+    "我现在很忙，下次再说吧。",
+    "我现在太忙，我们下次再说吧。",
+    "我现在太忙，咱们下次再说吧。",
+    "我现在太忙，下次再说吧。",
+    "我现在忙，我们下次再说吧。",
+    "我现在忙，咱们下次再说吧。",
+    "我现在忙，下次再说吧。"
+   ],
+   "answer": "我现在很忙，我们下次再说吧。",
+   "pinyin": "Wǒ xiànzài hěn máng, wǒmen xià cì zàishuō ba.",
+   "es": "I'm busy right now; let's talk about it next time.",
+   "rule": "下次再说 = let's talk about it later.",
+   "note": ""
+  },
+  {
+   "id": "L14n057",
+   "lesson": 14,
+   "point": "Usage L14 · 再说",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "我不想开车去，"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "，停车也不方便。"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "再说",
+     "hint": ""
+    }
+   ],
+   "answer": "我不想开车去，再说，停车也不方便。",
+   "pinyin": "Wǒ bù xiǎng kāichē qù, zàishuō, tíngchē yě bù fāngbiàn.",
+   "es": "I don't want to drive there; besides, parking isn't convenient either.",
+   "rule": "再说 introduces an extra reason.",
+   "note": ""
+  },
+  {
+   "id": "L14n058",
+   "lesson": 14,
+   "point": "Usage L14 · 商量",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Let's talk over tomorrow's plan.",
+   "context": "",
+   "accepted": [
+    "我们商量商量明天的计划吧。",
+    "我们商量一下明天的计划吧。",
+    "咱们商量商量明天的计划吧。",
+    "咱们商量一下明天的计划吧。"
+   ],
+   "answer": "我们商量商量明天的计划吧。",
+   "pinyin": "Wǒmen shāngliang shāngliang míngtiān de jìhuà ba.",
+   "es": "Let's talk over tomorrow's plan.",
+   "rule": "商量商量 / 商量一下 = talk it over a bit.",
+   "note": ""
+  },
+  {
+   "id": "L14n059",
+   "lesson": 14,
+   "point": "Usage L14 · 商量",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Let's get him over here to talk it over.",
+   "context": "",
+   "accepted": [
+    "咱们找他来商量商量吧。",
+    "咱们找他来商量一下吧。",
+    "咱们请他来商量商量吧。",
+    "咱们请他来商量一下吧。",
+    "我们找他来商量商量吧。",
+    "我们找他来商量一下吧。",
+    "我们请他来商量商量吧。",
+    "我们请他来商量一下吧。"
+   ],
+   "answer": "咱们找他来商量商量吧。",
+   "pinyin": "Zánmen zhǎo tā lái shāngliang shāngliang ba.",
+   "es": "Let's get him over here to talk it over.",
+   "rule": "找 + person + 来 + V = get someone to come and…",
+   "note": ""
+  },
+  {
+   "id": "L14n060",
+   "lesson": 14,
+   "point": "Usage L14 · 商量",
+   "type": "Correct",
+   "mode": "text",
+   "instruction": "The sentence has a mistake. Correct it.",
+   "prompt": "我跟大家商量商量一下考试的时间。",
+   "context": "",
+   "accepted": [
+    "我跟大家商量一下考试的时间。",
+    "我跟大家商量商量考试的时间。"
+   ],
+   "answer": "我跟大家商量一下考试的时间。",
+   "pinyin": "Wǒ gēn dàjiā shāngliang yíxià kǎoshì de shíjiān.",
+   "es": "I'll discuss the exam time with everyone.",
+   "rule": "Use either reduplication or 一下, not both.",
+   "note": ""
+  },
+  {
+   "id": "L14n061",
+   "lesson": 14,
+   "point": "Usage L14 · 建议",
+   "type": "Situation",
+   "mode": "text",
+   "instruction": "What would you say?",
+   "prompt": "Your class can't decide what to perform. Ask a friend for suggestions.",
+   "context": "",
+   "accepted": [
+    "你有什么建议？",
+    "你有什么建议吗？",
+    "您有什么建议？",
+    "您有什么建议吗？"
+   ],
+   "answer": "你有什么建议？",
+   "pinyin": "Nǐ yǒu shénme jiànyì?",
+   "es": "Do you have any suggestions?",
+   "rule": "建议 as a noun: 有什么建议？",
+   "note": ""
+  },
+  {
+   "id": "L14n062",
+   "lesson": 14,
+   "point": "Usage L14 · 建议",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "I suggest you perform a play; plays are more interesting than singing.",
+   "context": "",
+   "accepted": [
+    "我建议你表演话剧，话剧比唱歌有意思。",
+    "我建议你表演一个话剧，话剧比唱歌有意思。",
+    "我建议你们表演话剧，话剧比唱歌有意思。",
+    "我建议你们表演一个话剧，话剧比唱歌有意思。"
+   ],
+   "answer": "我建议你表演话剧，话剧比唱歌有意思。",
+   "pinyin": "Wǒ jiànyì nǐ biǎoyǎn huàjù, huàjù bǐ chànggē yǒu yìsi.",
+   "es": "I suggest you perform a play; plays are more interesting than singing.",
+   "rule": "建议 as a verb: 我建议你 + V.",
+   "note": ""
+  },
+  {
+   "id": "L14n063",
+   "lesson": 14,
+   "point": "Usage L14 · 建议",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "I have a suggestion: we can take a taxi to the party.",
+   "context": "",
+   "accepted": [
+    "我有一个建议，我们可以打车去参加晚会。",
+    "我有一个建议，我们可以打车去晚会。",
+    "我有一个建议，我们可以坐出租车去参加晚会。",
+    "我有一个建议，我们可以坐出租车去晚会。",
+    "我有一个建议，咱们可以打车去参加晚会。",
+    "我有一个建议，咱们可以打车去晚会。",
+    "我有一个建议，咱们可以坐出租车去参加晚会。",
+    "我有一个建议，咱们可以坐出租车去晚会。",
+    "我有个建议，我们可以打车去参加晚会。",
+    "我有个建议，我们可以打车去晚会。",
+    "我有个建议，我们可以坐出租车去参加晚会。",
+    "我有个建议，我们可以坐出租车去晚会。",
+    "我有个建议，咱们可以打车去参加晚会。",
+    "我有个建议，咱们可以打车去晚会。",
+    "我有个建议，咱们可以坐出租车去参加晚会。",
+    "我有个建议，咱们可以坐出租车去晚会。"
+   ],
+   "answer": "我有一个建议，我们可以打车去参加晚会。",
+   "pinyin": "Wǒ yǒu yí ge jiànyì, wǒmen kěyǐ dǎchē qù cānjiā wǎnhuì.",
+   "es": "I have a suggestion: we can take a taxi to the party.",
+   "rule": "建议 as a noun: 我有一个建议.",
+   "note": ""
+  },
+  {
+   "id": "L14n064",
+   "lesson": 14,
+   "point": "Usage L14 · 这样",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "You wrote it wrong; you should write it like this.",
+   "context": "",
+   "accepted": [
+    "你写错了，你应该这样写。",
+    "你写错了，应该这样写。"
+   ],
+   "answer": "你写错了，你应该这样写。",
+   "pinyin": "Nǐ xiěcuò le, nǐ yīnggāi zhèyàng xiě.",
+   "es": "You wrote it wrong; you should write it like this.",
+   "rule": "这样 + V = do it this way.",
+   "note": ""
+  },
+  {
+   "id": "L14n065",
+   "lesson": 14,
+   "point": "Usage L14 · 这样",
+   "type": "Situation",
+   "mode": "text",
+   "instruction": "What would you say?",
+   "prompt": "Your friends can't agree. Propose: “Tell you what, let's go together, OK?”",
+   "context": "",
+   "accepted": [
+    "这样吧，我们一起去，怎么样？",
+    "这样吧，我们一起去吧？",
+    "这样吧，我们一起去，好吗？",
+    "这样吧，咱们一起去，怎么样？",
+    "这样吧，咱们一起去吧？",
+    "这样吧，咱们一起去，好吗？"
+   ],
+   "answer": "这样吧，我们一起去，怎么样？",
+   "pinyin": "Zhèyàng ba, wǒmen yìqǐ qù, zěnmeyàng?",
+   "es": "Tell you what, let's go together, OK?",
+   "rule": "这样吧 introduces a proposal to settle things.",
+   "note": ""
+  },
+  {
+   "id": "L14n066",
+   "lesson": 14,
+   "point": "Usage L14 · 这样",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "我想要"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "的书，有很多图片。"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "这样",
+     "hint": ""
+    }
+   ],
+   "answer": "我想要这样的书，有很多图片。",
+   "pinyin": "Wǒ xiǎng yào zhèyàng de shū, yǒu hěn duō túpiàn.",
+   "es": "I want a book like this, with lots of pictures.",
+   "rule": "这样的 + noun = a … like this.",
+   "note": ""
+  },
+  {
+   "id": "L14n067",
+   "lesson": 14,
+   "point": "Usage L14 · 同意",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "You're right (all of you), I agree.",
+   "context": "",
+   "accepted": [
+    "你们说得对，我同意。",
+    "你说得对，我同意。"
+   ],
+   "answer": "你们说得对，我同意。",
+   "pinyin": "Nǐmen shuō de duì, wǒ tóngyì.",
+   "es": "You're right (all of you), I agree.",
+   "rule": "我同意 = I agree.",
+   "note": ""
+  },
+  {
+   "id": "L14n068",
+   "lesson": 14,
+   "point": "Usage L14 · 同意",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "We all agree with this plan.",
+   "context": "",
+   "accepted": [
+    "我们大家都同意这个计划。",
+    "我们都同意这个计划。",
+    "大家都同意这个计划。"
+   ],
+   "answer": "我们大家都同意这个计划。",
+   "pinyin": "Wǒmen dàjiā dōu tóngyì zhège jìhuà.",
+   "es": "We all agree with this plan.",
+   "rule": "同意 + thing = agree with something.",
+   "note": ""
+  },
+  {
+   "id": "L14n069",
+   "lesson": 14,
+   "point": "Usage L14 · 同意",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "他不"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "这个观点。"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "同意",
+     "hint": ""
+    }
+   ],
+   "answer": "他不同意这个观点。",
+   "pinyin": "Tā bù tóngyì zhège guāndiǎn.",
+   "es": "He doesn't agree with this point of view.",
+   "rule": "不同意 = disagree.",
+   "note": ""
+  },
+  {
+   "id": "L14n070",
+   "lesson": 14,
+   "point": "Usage L14 · 提高 / 水平",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "I'm working hard to improve my Chinese.",
+   "context": "",
+   "accepted": [
+    "我正在努力提高我的汉语水平。",
+    "我正在努力提高我的中文水平。",
+    "我在努力提高我的汉语水平。",
+    "我在努力提高我的中文水平。",
+    "我努力提高我的汉语水平。",
+    "我努力提高我的中文水平。"
+   ],
+   "answer": "我正在努力提高我的汉语水平。",
+   "pinyin": "Wǒ zhèngzài nǔlì tígāo wǒ de Hànyǔ shuǐpíng.",
+   "es": "I'm working hard to improve my Chinese.",
+   "rule": "提高 + 水平 = raise your level.",
+   "note": ""
+  },
+  {
+   "id": "L14n071",
+   "lesson": 14,
+   "point": "Usage L14 · 提高 / 水平",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Acting in a play can also improve our spoken Chinese.",
+   "context": "",
+   "accepted": [
+    "演话剧还能提高我们的口语水平。",
+    "演话剧还能提高我们的口语。",
+    "演话剧还可以提高我们的口语水平。",
+    "演话剧还可以提高我们的口语。",
+    "演话剧也能提高我们的口语水平。",
+    "演话剧也能提高我们的口语。",
+    "演话剧也可以提高我们的口语水平。",
+    "演话剧也可以提高我们的口语。",
+    "演话剧能提高我们的口语水平。",
+    "演话剧能提高我们的口语。",
+    "演话剧可以提高我们的口语水平。",
+    "演话剧可以提高我们的口语。",
+    "表演话剧还能提高我们的口语水平。",
+    "表演话剧还能提高我们的口语。",
+    "表演话剧还可以提高我们的口语水平。",
+    "表演话剧还可以提高我们的口语。",
+    "表演话剧也能提高我们的口语水平。",
+    "表演话剧也能提高我们的口语。",
+    "表演话剧也可以提高我们的口语水平。",
+    "表演话剧也可以提高我们的口语。",
+    "表演话剧能提高我们的口语水平。",
+    "表演话剧能提高我们的口语。",
+    "表演话剧可以提高我们的口语水平。",
+    "表演话剧可以提高我们的口语。"
+   ],
+   "answer": "演话剧还能提高我们的口语水平。",
+   "pinyin": "Yǎn huàjù hái néng tígāo wǒmen de kǒuyǔ shuǐpíng.",
+   "es": "Acting in a play can also improve our spoken Chinese.",
+   "rule": "提高 + 口语水平 = improve speaking.",
+   "note": ""
+  },
+  {
+   "id": "L14n072",
+   "lesson": 14,
+   "point": "Usage L14 · 提高 / 水平",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "What's your Chinese level like?",
+   "context": "",
+   "accepted": [
+    "你的汉语水平怎么样？",
+    "你的中文水平怎么样？",
+    "你汉语水平怎么样？",
+    "你中文水平怎么样？"
+   ],
+   "answer": "你的汉语水平怎么样？",
+   "pinyin": "Nǐ de Hànyǔ shuǐpíng zěnmeyàng?",
+   "es": "What's your Chinese level like?",
+   "rule": "水平 = level.",
+   "note": ""
+  },
+  {
+   "id": "L14n073",
+   "lesson": 14,
+   "point": "Usage L14 · 强 / 弱",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "When it comes to writing scripts, he's better than me.",
+   "context": "",
+   "accepted": [
+    "写剧本他比我强。",
+    "他写剧本比我强。"
+   ],
+   "answer": "写剧本他比我强。",
+   "pinyin": "Xiě jùběn tā bǐ wǒ qiáng.",
+   "es": "When it comes to writing scripts, he's better than me.",
+   "rule": "比 + B + 强 = better / stronger than B.",
+   "note": ""
+  },
+  {
+   "id": "L14n074",
+   "lesson": 14,
+   "point": "Usage L14 · 强 / 弱",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "我的中文听力比较"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "。"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "弱",
+     "hint": "",
+     "alternatives": [
+      "差"
+     ]
+    }
+   ],
+   "answer": "我的中文听力比较弱。",
+   "pinyin": "Wǒ de Zhōngwén tīnglì bǐjiào ruò.",
+   "es": "My Chinese listening is rather weak.",
+   "rule": "弱 = weak, the opposite of 强.",
+   "note": ""
+  },
+  {
+   "id": "L14n075",
+   "lesson": 14,
+   "point": "Notes L14 · Greetings",
+   "type": "Situation",
+   "mode": "text",
+   "instruction": "What would you say?",
+   "prompt": "You run into a friend you haven't seen for a long time. Greet them.",
+   "context": "",
+   "accepted": [
+    "好久不见！",
+    "好久不见了！",
+    "好久没见！",
+    "好久没见了！",
+    "好久没见到你了！"
+   ],
+   "answer": "好久不见！",
+   "pinyin": "Hǎojiǔ bú jiàn!",
+   "es": "Long time no see!",
+   "rule": "好久不见 / 好久没见到你了 = long time no see.",
+   "note": ""
+  },
+  {
+   "id": "L14n076",
+   "lesson": 14,
+   "point": "Notes L14 · Greetings",
+   "type": "Situation",
+   "mode": "text",
+   "instruction": "What would you say?",
+   "prompt": "A friend you haven't seen in ages drops by. Ask what brings them here today.",
+   "context": "",
+   "accepted": [
+    "今天怎么有时间过来了？",
+    "今天怎么有空儿过来了？",
+    "今天怎么有空过来了？",
+    "你今天怎么有时间过来了？",
+    "你今天怎么有空儿过来了？",
+    "你今天怎么有空过来了？"
+   ],
+   "answer": "今天怎么有时间过来了？",
+   "pinyin": "Jīntiān zěnme yǒu shíjiān guòlai le?",
+   "es": "How come you have time to drop by today?",
+   "rule": "怎么 + 有时间 + 过来了 = what brings you here?",
+   "note": ""
+  },
+  {
+   "id": "L14n077",
+   "lesson": 14,
+   "point": "Notes L14 · Greetings",
+   "type": "Situation",
+   "mode": "text",
+   "instruction": "What would you say?",
+   "prompt": "You bump into an old friend in Beijing by chance. Say what a coincidence it is.",
+   "context": "",
+   "accepted": [
+    "太巧了！",
+    "真巧！",
+    "真巧啊！"
+   ],
+   "answer": "太巧了！",
+   "pinyin": "Tài qiǎo le!",
+   "es": "What a coincidence!",
+   "rule": "太巧了 = what a coincidence.",
+   "note": ""
   }
  ]
 }
