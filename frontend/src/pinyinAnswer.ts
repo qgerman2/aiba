@@ -23,8 +23,8 @@ export function looksLikePinyin(value: string) {
 // 不/没 in A-not-A questions, 还是 shi…), even though dictionaries list a full tone.
 const OFTEN_NEUTRAL = new Set([..."个么们子头来去上下里边面不没一是的得地了着过吗呢吧啊儿候西"]);
 
-// Second syllables that are neutral in common words: 朋友, 多少, 衣服, 认识, 喜欢, 清楚, 漂亮, 热闹…
-const NEUTRAL_SECOND = new Set([..."友少服识欢气楚亮思生字方息宜和快诉系道烦情户算量白闹"]);
+// Second syllables that are neutral in common words: 朋友, 多少, 衣服, 认识, 喜欢, 清楚, 漂亮, 热闹, 点心…
+const NEUTRAL_SECOND = new Set([..."友少服识欢气楚亮思生字方息宜和快诉系道烦情户算量白闹心"]);
 
 function isHan(char: string) {
   return /[㐀-鿿〇]/.test(char);

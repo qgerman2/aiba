@@ -16536,6 +16536,955 @@
    "es": "What a coincidence!",
    "rule": "太巧了 = what a coincidence.",
    "note": ""
+  },
+  {
+   "id": "L3n001",
+   "lesson": 3,
+   "point": "“有”字句 · Sentences with 有",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "I don't have a younger brother.",
+   "context": "",
+   "accepted": [
+    "我没有弟弟。",
+    "我没弟弟。"
+   ],
+   "answer": "我没有弟弟。",
+   "pinyin": "Wǒ méiyǒu dìdi.",
+   "es": "I don't have a younger brother.",
+   "rule": "The negative of 有 is 没有 (never 不有).",
+   "note": ""
+  },
+  {
+   "id": "L3n002",
+   "lesson": 3,
+   "point": "“有”字句 · Sentences with 有",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Does your family have a dog?",
+   "context": "",
+   "accepted": [
+    "你们家有狗吗？",
+    "你们家有小狗吗？",
+    "你家有狗吗？",
+    "你家有小狗吗？"
+   ],
+   "answer": "你们家有狗吗？",
+   "pinyin": "Nǐmen jiā yǒu gǒu ma?",
+   "es": "Does your family have a dog?",
+   "rule": "Subject + 有 + object + 吗？",
+   "note": ""
+  },
+  {
+   "id": "L3n003",
+   "lesson": 3,
+   "point": "“有”字句 · Sentences with 有",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "There are six people in his family.",
+   "context": "",
+   "accepted": [
+    "他家有六口人。",
+    "他们家有六口人。"
+   ],
+   "answer": "他家有六口人。",
+   "pinyin": "Tā jiā yǒu liù kǒu rén.",
+   "es": "There are six people in his family.",
+   "rule": "Family size: 家 + 有 + number + 口人.",
+   "note": ""
+  },
+  {
+   "id": "L3n004",
+   "lesson": 3,
+   "point": "“有”字句 · Sentences with 有",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Does she have an English class today?",
+   "context": "",
+   "accepted": [
+    "她今天有英语课吗？",
+    "今天她有英语课吗？"
+   ],
+   "answer": "她今天有英语课吗？",
+   "pinyin": "Tā jīntiān yǒu Yīngyǔ kè ma?",
+   "es": "Does she have an English class today?",
+   "rule": "有 + 课 = have a class.",
+   "note": ""
+  },
+  {
+   "id": "L3n005",
+   "lesson": 3,
+   "point": "“有”字句 · Sentences with 有",
+   "type": "Transform",
+   "mode": "text",
+   "instruction": "Make it negative",
+   "prompt": "我有咖啡。",
+   "context": "",
+   "accepted": [
+    "我没有咖啡。",
+    "我没咖啡。"
+   ],
+   "answer": "我没有咖啡。",
+   "pinyin": "Wǒ méiyǒu kāfēi.",
+   "es": "I don't have coffee.",
+   "rule": "有 → 没有.",
+   "note": ""
+  },
+  {
+   "id": "L3n006",
+   "lesson": 3,
+   "point": "“有”字句 · Sentences with 有",
+   "type": "Transform",
+   "mode": "text",
+   "instruction": "Turn it into a question",
+   "prompt": "他有女儿。",
+   "context": "",
+   "accepted": [
+    "他有女儿吗？"
+   ],
+   "answer": "他有女儿吗？",
+   "pinyin": "Tā yǒu nǚ'ér ma?",
+   "es": "Does he have a daughter?",
+   "rule": "Add 吗 at the end; the word order stays the same.",
+   "note": ""
+  },
+  {
+   "id": "L3n007",
+   "lesson": 3,
+   "point": "“有”字句 · Sentences with 有",
+   "type": "Choose",
+   "mode": "choice",
+   "instruction": "Choose the correct sentence",
+   "prompt": "Lin Na doesn't have a dog.",
+   "context": "",
+   "options": [
+    "林娜不有狗。",
+    "林娜没有狗。",
+    "林娜没狗有。"
+   ],
+   "accepted": [
+    "林娜没有狗。"
+   ],
+   "answer": "林娜没有狗。",
+   "pinyin": "Lín Nà méiyǒu gǒu.",
+   "es": "Lin Na doesn't have a dog.",
+   "rule": "有 is negated with 没, never 不: 没有 + object.",
+   "note": ""
+  },
+  {
+   "id": "L3n008",
+   "lesson": 3,
+   "point": "“有”字句 · Sentences with 有",
+   "type": "Order",
+   "mode": "tiles",
+   "instruction": "Put the words in order",
+   "prompt": "十个 / 有 / 我们班 / 学生",
+   "context": "There are ten students in our class.",
+   "tiles": [
+    "十个",
+    "有",
+    "我们班",
+    "学生"
+   ],
+   "accepted": [
+    "我们班有十个学生。"
+   ],
+   "answer": "我们班有十个学生。",
+   "pinyin": "Wǒmen bān yǒu shí ge xuésheng.",
+   "es": "There are ten students in our class.",
+   "rule": "Place + 有 + number + measure word + noun = there are…",
+   "note": ""
+  },
+  {
+   "id": "L3n009",
+   "lesson": 3,
+   "point": "“有”字句 · Sentences with 有",
+   "type": "Situation",
+   "mode": "text",
+   "instruction": "What would you say?",
+   "prompt": "A friend asks to see photos of your family. Say you don't have any.",
+   "context": "",
+   "accepted": [
+    "我没有照片。",
+    "我没照片。",
+    "我没有我们家的照片。",
+    "我没有。"
+   ],
+   "answer": "我没有照片。",
+   "pinyin": "Wǒ méiyǒu zhàopiàn.",
+   "es": "I don't have any photos.",
+   "rule": "没有 + object.",
+   "note": ""
+  },
+  {
+   "id": "L3n010",
+   "lesson": 3,
+   "point": "表领属关系的定语 · Possessive modifier with 的",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "This is Lin Na's dog.",
+   "context": "",
+   "accepted": [
+    "这是林娜的狗。",
+    "这是林娜的小狗。"
+   ],
+   "answer": "这是林娜的狗。",
+   "pinyin": "Zhè shì Lín Nà de gǒu.",
+   "es": "This is Lin Na's dog.",
+   "rule": "Name + 的 + noun shows possession.",
+   "note": ""
+  },
+  {
+   "id": "L3n011",
+   "lesson": 3,
+   "point": "表领属关系的定语 · Possessive modifier with 的",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "My older sister's daughter is five this year.",
+   "context": "",
+   "accepted": [
+    "我姐姐的女儿今年五岁。",
+    "姐姐的女儿今年五岁。"
+   ],
+   "answer": "我姐姐的女儿今年五岁。",
+   "pinyin": "Wǒ jiějie de nǚ'ér jīnnián wǔ suì.",
+   "es": "My older sister's daughter is five this year.",
+   "rule": "Noun + 的 + noun: 姐姐的女儿 (的 can only be dropped right after a pronoun: 我姐姐).",
+   "note": ""
+  },
+  {
+   "id": "L3n012",
+   "lesson": 3,
+   "point": "表领属关系的定语 · Possessive modifier with 的",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Is this your photo?",
+   "context": "",
+   "accepted": [
+    "这是你的照片吗？",
+    "这是您的照片吗？"
+   ],
+   "answer": "这是你的照片吗？",
+   "pinyin": "Zhè shì nǐ de zhàopiàn ma?",
+   "es": "Is this your photo?",
+   "rule": "Pronoun + 的 + noun: 你的照片.",
+   "note": ""
+  },
+  {
+   "id": "L3n013",
+   "lesson": 3,
+   "point": "表领属关系的定语 · Possessive modifier with 的",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "My mom's job keeps her very busy.",
+   "context": "",
+   "accepted": [
+    "我妈妈的工作很忙。",
+    "妈妈的工作很忙。",
+    "我妈妈工作很忙。",
+    "妈妈工作很忙。"
+   ],
+   "answer": "我妈妈的工作很忙。",
+   "pinyin": "Wǒ māma de gōngzuò hěn máng.",
+   "es": "My mom's job keeps her very busy.",
+   "rule": "我妈妈 needs no 的 (pronoun + family member); 妈妈的工作 does.",
+   "note": ""
+  },
+  {
+   "id": "L3n014",
+   "lesson": 3,
+   "point": "表领属关系的定语 · Possessive modifier with 的",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Our teacher's surname is Chen.",
+   "context": "",
+   "accepted": [
+    "我们老师姓陈。",
+    "我们的老师姓陈。"
+   ],
+   "answer": "我们老师姓陈。",
+   "pinyin": "Wǒmen lǎoshī xìng Chén.",
+   "es": "Our teacher's surname is Chen.",
+   "rule": "Pronoun + teacher / school often drops 的: 我们老师, 我们学校.",
+   "note": ""
+  },
+  {
+   "id": "L3n015",
+   "lesson": 3,
+   "point": "表领属关系的定语 · Possessive modifier with 的",
+   "type": "Correct",
+   "mode": "text",
+   "instruction": "The sentence has a mistake. Correct it.",
+   "prompt": "这是丁力波照片。",
+   "context": "",
+   "accepted": [
+    "这是丁力波的照片。"
+   ],
+   "answer": "这是丁力波的照片。",
+   "pinyin": "Zhè shì Dīng Lìbō de zhàopiàn.",
+   "es": "This is Ding Libo's photo.",
+   "rule": "A name showing possession needs 的: 丁力波的照片.",
+   "note": ""
+  },
+  {
+   "id": "L3n016",
+   "lesson": 3,
+   "point": "表领属关系的定语 · Possessive modifier with 的",
+   "type": "Order",
+   "mode": "tiles",
+   "instruction": "Put the words in order",
+   "prompt": "女儿 / 的 / 陆雨平 / 很漂亮",
+   "context": "Lu Yuping's daughter is very pretty.",
+   "tiles": [
+    "女儿",
+    "的",
+    "陆雨平",
+    "很漂亮"
+   ],
+   "accepted": [
+    "陆雨平的女儿很漂亮。"
+   ],
+   "answer": "陆雨平的女儿很漂亮。",
+   "pinyin": "Lù Yǔpíng de nǚ'ér hěn piàoliang.",
+   "es": "Lu Yuping's daughter is very pretty.",
+   "rule": "The owner comes first, then 的, then the thing owned.",
+   "note": ""
+  },
+  {
+   "id": "L3n017",
+   "lesson": 3,
+   "point": "表领属关系的定语 · Possessive modifier with 的",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "那是我"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "小狗。"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "的",
+     "hint": ""
+    }
+   ],
+   "answer": "那是我的小狗。",
+   "pinyin": "Nà shì wǒ de xiǎogǒu.",
+   "es": "That's my puppy.",
+   "rule": "Pronoun + 的 + noun.",
+   "note": ""
+  },
+  {
+   "id": "L3n018",
+   "lesson": 3,
+   "point": "数量词做定语 · Number + measure word",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "I have three photos.",
+   "context": "",
+   "accepted": [
+    "我有三张照片。"
+   ],
+   "answer": "我有三张照片。",
+   "pinyin": "Wǒ yǒu sān zhāng zhàopiàn.",
+   "es": "I have three photos.",
+   "rule": "Photos are flat, so they take 张: 三张照片.",
+   "note": ""
+  },
+  {
+   "id": "L3n019",
+   "lesson": 3,
+   "point": "数量词做定语 · Number + measure word",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "That friend is American.",
+   "context": "",
+   "accepted": [
+    "那个朋友是美国人。",
+    "那位朋友是美国人。"
+   ],
+   "answer": "那个朋友是美国人。",
+   "pinyin": "Nà ge péngyou shì Měiguórén.",
+   "es": "That friend is American.",
+   "rule": "这 / 那 + measure word + noun: 那个朋友.",
+   "note": ""
+  },
+  {
+   "id": "L3n020",
+   "lesson": 3,
+   "point": "数量词做定语 · Number + measure word",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "There are four people in her family.",
+   "context": "",
+   "accepted": [
+    "她家有四口人。",
+    "她们家有四口人。"
+   ],
+   "answer": "她家有四口人。",
+   "pinyin": "Tā jiā yǒu sì kǒu rén.",
+   "es": "There are four people in her family.",
+   "rule": "口 counts the people in a family.",
+   "note": ""
+  },
+  {
+   "id": "L3n021",
+   "lesson": 3,
+   "point": "数量词做定语 · Number + measure word",
+   "type": "Correct",
+   "mode": "text",
+   "instruction": "The sentence has a mistake. Correct it.",
+   "prompt": "我们班有二十口人。",
+   "context": "",
+   "accepted": [
+    "我们班有二十个人。",
+    "我们班有二十个学生。"
+   ],
+   "answer": "我们班有二十个人。",
+   "pinyin": "Wǒmen bān yǒu èrshí ge rén.",
+   "es": "There are twenty people in our class.",
+   "rule": "口 is only for family members; elsewhere people take 个.",
+   "note": ""
+  },
+  {
+   "id": "L3n022",
+   "lesson": 3,
+   "point": "数量词做定语 · Number + measure word",
+   "type": "Correct",
+   "mode": "text",
+   "instruction": "The sentence has a mistake. Correct it.",
+   "prompt": "那照片是谁的？",
+   "context": "",
+   "accepted": [
+    "那张照片是谁的？"
+   ],
+   "answer": "那张照片是谁的？",
+   "pinyin": "Nà zhāng zhàopiàn shì shéi de?",
+   "es": "Whose photo is that?",
+   "rule": "这 / 那 need a measure word before the noun: 那张照片.",
+   "note": ""
+  },
+  {
+   "id": "L3n023",
+   "lesson": 3,
+   "point": "数量词做定语 · Number + measure word",
+   "type": "Choose",
+   "mode": "choice",
+   "instruction": "Choose the correct sentence",
+   "prompt": "There are five people in my family.",
+   "context": "",
+   "options": [
+    "我家有五口人。",
+    "我家有五个口人。",
+    "我家有五人。"
+   ],
+   "accepted": [
+    "我家有五口人。"
+   ],
+   "answer": "我家有五口人。",
+   "pinyin": "Wǒ jiā yǒu wǔ kǒu rén.",
+   "es": "There are five people in my family.",
+   "rule": "Number + 口 + 人, with no other measure word.",
+   "note": ""
+  },
+  {
+   "id": "L3n024",
+   "lesson": 3,
+   "point": "数量词做定语 · Number + measure word",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "这是我们班的一"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "照片。"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "张",
+     "hint": ""
+    }
+   ],
+   "answer": "这是我们班的一张照片。",
+   "pinyin": "Zhè shì wǒmen bān de yì zhāng zhàopiàn.",
+   "es": "This is a photo of our class.",
+   "rule": "张 is the measure word for photos.",
+   "note": ""
+  },
+  {
+   "id": "L3n025",
+   "lesson": 3,
+   "point": "数量词做定语 · Number + measure word",
+   "type": "Order",
+   "mode": "tiles",
+   "instruction": "Put the words in order",
+   "prompt": "两个 / 有 / 哥哥 / 他",
+   "context": "He has two older brothers.",
+   "tiles": [
+    "两个",
+    "有",
+    "哥哥",
+    "他"
+   ],
+   "accepted": [
+    "他有两个哥哥。"
+   ],
+   "answer": "他有两个哥哥。",
+   "pinyin": "Tā yǒu liǎng ge gēge.",
+   "es": "He has two older brothers.",
+   "rule": "Number + measure word go right before the noun: 两个哥哥.",
+   "note": ""
+  },
+  {
+   "id": "L3n026",
+   "lesson": 3,
+   "point": "用疑问代词的问句(2)：谁、几 · Question words 谁 / 几",
+   "type": "Transform",
+   "mode": "text",
+   "instruction": "Ask who likes eating dumplings",
+   "prompt": "林娜喜欢吃饺子。",
+   "context": "",
+   "accepted": [
+    "谁喜欢吃饺子？"
+   ],
+   "answer": "谁喜欢吃饺子？",
+   "pinyin": "Shéi xǐhuan chī jiǎozi?",
+   "es": "Who likes eating dumplings?",
+   "rule": "Replace the person with 谁; the word order stays the same.",
+   "note": ""
+  },
+  {
+   "id": "L3n027",
+   "lesson": 3,
+   "point": "用疑问代词的问句(2)：谁、几 · Question words 谁 / 几",
+   "type": "Transform",
+   "mode": "text",
+   "instruction": "Ask how old she is",
+   "prompt": "她今年五岁。",
+   "context": "",
+   "accepted": [
+    "她今年几岁？"
+   ],
+   "answer": "她今年几岁？",
+   "pinyin": "Tā jīnnián jǐ suì?",
+   "es": "How old is she this year?",
+   "rule": "Replace the number with 几; the word order stays the same.",
+   "note": ""
+  },
+  {
+   "id": "L3n028",
+   "lesson": 3,
+   "point": "用疑问代词的问句(2)：谁、几 · Question words 谁 / 几",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Whose photo is this?",
+   "context": "",
+   "accepted": [
+    "这是谁的照片？",
+    "这张照片是谁的？"
+   ],
+   "answer": "这是谁的照片？",
+   "pinyin": "Zhè shì shéi de zhàopiàn?",
+   "es": "Whose photo is this?",
+   "rule": "谁的 = whose: 谁的照片.",
+   "note": ""
+  },
+  {
+   "id": "L3n029",
+   "lesson": 3,
+   "point": "用疑问代词的问句(2)：谁、几 · Question words 谁 / 几",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "How many people are there in your class?",
+   "context": "",
+   "accepted": [
+    "你们班有几个人？",
+    "你们班有几个学生？",
+    "你们班有多少人？",
+    "你们班有多少学生？",
+    "你班有几个人？",
+    "你班有几个学生？",
+    "你班有多少人？",
+    "你班有多少学生？"
+   ],
+   "answer": "你们班有几个人？",
+   "pinyin": "Nǐmen bān yǒu jǐ ge rén?",
+   "es": "How many people are there in your class?",
+   "rule": "几 + measure word asks “how many” (for small numbers).",
+   "note": ""
+  },
+  {
+   "id": "L3n030",
+   "lesson": 3,
+   "point": "用疑问代词的问句(2)：谁、几 · Question words 谁 / 几",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Who is your Chinese teacher?",
+   "context": "",
+   "accepted": [
+    "你的汉语老师是谁？",
+    "你们的汉语老师是谁？",
+    "你汉语老师是谁？",
+    "你们汉语老师是谁？",
+    "谁是你的汉语老师？",
+    "谁是你们的汉语老师？",
+    "谁是你汉语老师？",
+    "谁是你们汉语老师？"
+   ],
+   "answer": "你的汉语老师是谁？",
+   "pinyin": "Nǐ de Hànyǔ lǎoshī shì shéi?",
+   "es": "Who is your Chinese teacher?",
+   "rule": "谁 takes the place of the person you're asking about.",
+   "note": ""
+  },
+  {
+   "id": "L3n031",
+   "lesson": 3,
+   "point": "用疑问代词的问句(2)：谁、几 · Question words 谁 / 几",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "How many older sisters do you have?",
+   "context": "",
+   "accepted": [
+    "你有几个姐姐？"
+   ],
+   "answer": "你有几个姐姐？",
+   "pinyin": "Nǐ yǒu jǐ ge jiějie?",
+   "es": "How many older sisters do you have?",
+   "rule": "几 + measure word + noun.",
+   "note": ""
+  },
+  {
+   "id": "L3n032",
+   "lesson": 3,
+   "point": "用疑问代词的问句(2)：谁、几 · Question words 谁 / 几",
+   "type": "Situation",
+   "mode": "text",
+   "instruction": "What would you say?",
+   "prompt": "You meet a friend's little daughter. Ask her how old she is.",
+   "context": "",
+   "accepted": [
+    "你今年几岁？",
+    "你今年几岁了？",
+    "你几岁？",
+    "你几岁了？"
+   ],
+   "answer": "你今年几岁？",
+   "pinyin": "Nǐ jīnnián jǐ suì?",
+   "es": "How old are you?",
+   "rule": "今年几岁？ is how you ask a child's age (not an adult's).",
+   "note": ""
+  },
+  {
+   "id": "L3n033",
+   "lesson": 3,
+   "point": "用疑问代词的问句(2)：谁、几 · Question words 谁 / 几",
+   "type": "Correct",
+   "mode": "text",
+   "instruction": "The sentence has a mistake. Correct it.",
+   "prompt": "谁是那？",
+   "context": "",
+   "accepted": [
+    "那是谁？"
+   ],
+   "answer": "那是谁？",
+   "pinyin": "Nà shì shéi?",
+   "es": "Who is that?",
+   "rule": "Keep statement order (那是我哥哥) and put 谁 where the answer goes.",
+   "note": ""
+  },
+  {
+   "id": "L3n034",
+   "lesson": 3,
+   "point": "用疑问代词的问句(2)：谁、几 · Question words 谁 / 几",
+   "type": "Choose",
+   "mode": "choice",
+   "instruction": "Choose the correct sentence",
+   "prompt": "How old is your daughter this year?",
+   "context": "",
+   "options": [
+    "你女儿今年几岁？",
+    "你女儿今年几个岁？",
+    "你女儿几岁今年？"
+   ],
+   "accepted": [
+    "你女儿今年几岁？"
+   ],
+   "answer": "你女儿今年几岁？",
+   "pinyin": "Nǐ nǚ'ér jīnnián jǐ suì?",
+   "es": "How old is your daughter this year?",
+   "rule": "岁 is itself a measure word, so no 个; the time word 今年 comes before the predicate.",
+   "note": ""
+  },
+  {
+   "id": "L3n035",
+   "lesson": 3,
+   "point": "还(1)：表示补充 · 还 = also, in addition",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "I have two older sisters and also a younger brother.",
+   "context": "",
+   "accepted": [
+    "我有两个姐姐，还有一个弟弟。"
+   ],
+   "answer": "我有两个姐姐，还有一个弟弟。",
+   "pinyin": "Wǒ yǒu liǎng ge jiějie, hái yǒu yí ge dìdi.",
+   "es": "I have two older sisters and also a younger brother.",
+   "rule": "……，还 + verb adds something more.",
+   "note": ""
+  },
+  {
+   "id": "L3n036",
+   "lesson": 3,
+   "point": "还(1)：表示补充 · 还 = also, in addition",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "I want coffee, and dim sum too.",
+   "context": "",
+   "accepted": [
+    "我要咖啡，还要点心。",
+    "我要咖啡，我还要点心。"
+   ],
+   "answer": "我要咖啡，还要点心。",
+   "pinyin": "Wǒ yào kāfēi, hái yào diǎnxin.",
+   "es": "I want coffee, and dim sum too.",
+   "rule": "还 + 要 = also want.",
+   "note": ""
+  },
+  {
+   "id": "L3n037",
+   "lesson": 3,
+   "point": "还(1)：表示补充 · 还 = also, in addition",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "Lin Na has an older brother and also two younger sisters.",
+   "context": "",
+   "accepted": [
+    "林娜有一个哥哥，还有两个妹妹。"
+   ],
+   "answer": "林娜有一个哥哥，还有两个妹妹。",
+   "pinyin": "Lín Nà yǒu yí ge gēge, hái yǒu liǎng ge mèimei.",
+   "es": "Lin Na has an older brother and also two younger sisters.",
+   "rule": "还有 = and also has.",
+   "note": ""
+  },
+  {
+   "id": "L3n038",
+   "lesson": 3,
+   "point": "还(1)：表示补充 · 还 = also, in addition",
+   "type": "Order",
+   "mode": "tiles",
+   "instruction": "Put the words in order",
+   "prompt": "我 / 有 / 两个弟弟 / 还有 / 一个哥哥",
+   "context": "I have two younger brothers and also an older brother.",
+   "tiles": [
+    "我",
+    "有",
+    "两个弟弟",
+    "还有",
+    "一个哥哥"
+   ],
+   "accepted": [
+    "我有两个弟弟，还有一个哥哥。",
+    "我有一个哥哥，还有两个弟弟。"
+   ],
+   "answer": "我有两个弟弟，还有一个哥哥。",
+   "pinyin": "Wǒ yǒu liǎng ge dìdi, hái yǒu yí ge gēge.",
+   "es": "I have two younger brothers and also an older brother.",
+   "rule": "还 goes before the verb of the added part: 还有.",
+   "note": ""
+  },
+  {
+   "id": "L3n039",
+   "lesson": 3,
+   "point": "还(1)：表示补充 · 还 = also, in addition",
+   "type": "Correct",
+   "mode": "text",
+   "instruction": "The sentence has a mistake. Correct it.",
+   "prompt": "我要饺子，还包子。",
+   "context": "",
+   "accepted": [
+    "我要饺子，还要包子。"
+   ],
+   "answer": "我要饺子，还要包子。",
+   "pinyin": "Wǒ yào jiǎozi, hái yào bāozi.",
+   "es": "I want dumplings, and steamed buns too.",
+   "rule": "还 is an adverb, so it needs a verb after it: 还要包子.",
+   "note": ""
+  },
+  {
+   "id": "L3n040",
+   "lesson": 3,
+   "point": "还(1)：表示补充 · 还 = also, in addition",
+   "type": "Situation",
+   "mode": "text",
+   "instruction": "What would you say?",
+   "prompt": "At a café you've already ordered coffee. Add that you'd also like dim sum.",
+   "context": "",
+   "accepted": [
+    "还要点心。",
+    "我还要点心。"
+   ],
+   "answer": "还要点心。",
+   "pinyin": "Hái yào diǎnxin.",
+   "es": "I'd also like some dim sum.",
+   "rule": "还要 = want … as well.",
+   "note": ""
+  },
+  {
+   "id": "L3n041",
+   "lesson": 3,
+   "point": "还(1)：表示补充 · 还 = also, in addition",
+   "type": "Fill in",
+   "mode": "cloze",
+   "instruction": "Complete the sentence",
+   "segments": [
+    {
+     "text": "我们家有爸爸、妈妈、两个哥哥，"
+    },
+    {
+     "gap": 0
+    },
+    {
+     "text": "有我。"
+    }
+   ],
+   "gaps": [
+    {
+     "answer": "还",
+     "hint": ""
+    }
+   ],
+   "answer": "我们家有爸爸、妈妈、两个哥哥，还有我。",
+   "pinyin": "Wǒmen jiā yǒu bàba, māma, liǎng ge gēge, hái yǒu wǒ.",
+   "es": "In my family there's my dad, my mom, two older brothers, and me.",
+   "rule": "还有 adds the last item.",
+   "note": ""
+  },
+  {
+   "id": "L3n042",
+   "lesson": 3,
+   "point": "Notes L3 · 真 + adjective",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "This photo is really pretty!",
+   "context": "",
+   "accepted": [
+    "这张照片真漂亮！"
+   ],
+   "answer": "这张照片真漂亮！",
+   "pinyin": "Zhè zhāng zhàopiàn zhēn piàoliang!",
+   "es": "This photo is really pretty!",
+   "rule": "真 + adjective = really…! (an exclamation).",
+   "note": ""
+  },
+  {
+   "id": "L3n043",
+   "lesson": 3,
+   "point": "Notes L3 · 真 + adjective",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "The dumplings are really tasty!",
+   "context": "",
+   "accepted": [
+    "饺子真好吃！",
+    "这个饺子真好吃！"
+   ],
+   "answer": "饺子真好吃！",
+   "pinyin": "Jiǎozi zhēn hǎochī!",
+   "es": "The dumplings are really tasty!",
+   "rule": "真 + adjective.",
+   "note": ""
+  },
+  {
+   "id": "L3n044",
+   "lesson": 3,
+   "point": "Notes L3 · 真 + adjective",
+   "type": "Translate",
+   "mode": "text",
+   "instruction": "Say it in Chinese",
+   "prompt": "You're really busy!",
+   "context": "",
+   "accepted": [
+    "你真忙！"
+   ],
+   "answer": "你真忙！",
+   "pinyin": "Nǐ zhēn máng!",
+   "es": "You're really busy!",
+   "rule": "真 + adjective.",
+   "note": ""
+  },
+  {
+   "id": "L3n045",
+   "lesson": 3,
+   "point": "Notes L3 · 真 + adjective",
+   "type": "Situation",
+   "mode": "text",
+   "instruction": "What would you say?",
+   "prompt": "A friend shows you a photo of her daughter. Say how pretty she is.",
+   "context": "",
+   "accepted": [
+    "你女儿真漂亮！",
+    "你的女儿真漂亮！",
+    "她真漂亮！"
+   ],
+   "answer": "你女儿真漂亮！",
+   "pinyin": "Nǐ nǚ'ér zhēn piàoliang!",
+   "es": "Your daughter is really pretty!",
+   "rule": "真 + adjective expresses admiration.",
+   "note": ""
+  },
+  {
+   "id": "L3n046",
+   "lesson": 3,
+   "point": "Notes L3 · 真 + adjective",
+   "type": "Correct",
+   "mode": "text",
+   "instruction": "The sentence has a mistake. Correct it.",
+   "prompt": "她的狗真很漂亮！",
+   "context": "",
+   "accepted": [
+    "她的狗真漂亮！",
+    "她的狗很漂亮！"
+   ],
+   "answer": "她的狗真漂亮！",
+   "pinyin": "Tā de gǒu zhēn piàoliang!",
+   "es": "Her dog is really pretty!",
+   "rule": "真 already means “really”: don't add 很 after it.",
+   "note": ""
   }
  ]
 }
